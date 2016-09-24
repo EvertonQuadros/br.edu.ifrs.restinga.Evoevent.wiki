@@ -11,6 +11,7 @@
 |@author|Nome do desenvolvedor.|
 |@deprecated|Marca o método como deprecated.|
 |@throws|Documenta uma exceção lançada por um método.|
+|@exception|O mesmo que o @throws.|
 |@param|Define um parâmetro do método. Requerido para cada parâmetro.|
 |@return|Documenta o valor de retorno.|
 |@see|Documenta uma associação a outro método ou classe.|
