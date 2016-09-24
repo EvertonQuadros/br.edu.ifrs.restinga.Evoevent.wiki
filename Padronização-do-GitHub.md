@@ -12,7 +12,7 @@ Todo commit possui um título e um corpo (descrição). O título deve ser objet
 
 O título deve ser composto da data no formato dd/mm/aa ou dd/mm/aaaa e o tipo do commit realizado. A descrição deve conter em detalhes o que o commit está realizando, ou alterando respectivamente e o que será afetado se for o caso.
 
-**Exemplo de mensagem de commit correto**
+**Exemplo de mensagem de commit correto:**
 ***
 ![Exemplo de mensagem](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github1.png)
 ***
