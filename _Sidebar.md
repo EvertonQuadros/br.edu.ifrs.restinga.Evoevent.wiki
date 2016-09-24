@@ -1,6 +1,6 @@
 **Projeto Evoevent**
 
-* [Tela Inicial](link)
+* [Tela Inicial](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki)
 
 **Informações gerais do projeto**
 
