@@ -1,5 +1,5 @@
 ***
-## **Variáveis, Classes e Métodos**
+## **Padronização de nomes do projeto**
 ***
 ### **Variáveis**
 ***
