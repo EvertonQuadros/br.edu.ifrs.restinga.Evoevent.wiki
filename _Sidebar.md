@@ -4,7 +4,8 @@
 ***
 ## **Desenvolvimento**
 ### Regras de padronização
-#### [Variáveis, Classes e Métodos](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Vari%C3%A1veis,-Classes-e-M%C3%A9todos)
+#### [Padrão de nomes Java](link)
+#### [Padrão de nomes do projeto](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Vari%C3%A1veis,-Classes-e-M%C3%A9todos)
 #### [Padronização](link)
 ***
 ## **Análise e Projeto**
