@@ -64,10 +64,10 @@
 ***
 ### **Nomenclatura dos beans**
 ***
-| Tipo do Bean  | Nome da classe bean| Nome do escopo              | Descrição                 |
-|:-------------:|:------------------:|:---------------------------:|---------------------------|
-| Crud          | Operacao + classe  |nome da classe               |OperacaoLivro (Livro)      |
-| Auxiliar      | classe + Bean      |nome da classe + Bean        |LivroBean (LivroBean)      |
-| Util          | classe + Util      |nome da classe maiúscula     |MatematicaUtil (MATEMATICA)|
+| Tipo do Bean  | Nome da classe bean| Nome do escopo              |Exemplos de nome da classe e nome (escopo) |
+|:-------------:|:------------------:|:---------------------------:|-------------------------------------------|
+| Crud          | Operacao + classe  |nome da classe               |OperacaoLivro (Livro)                      |
+| Auxiliar      | classe + Bean      |nome da classe + Bean        |LivroBean (LivroBean)                      |
+| Util          | classe + Util      |nome da classe maiúscula     |MatematicaUtil (MATEMATICA)                |
 
 ***
