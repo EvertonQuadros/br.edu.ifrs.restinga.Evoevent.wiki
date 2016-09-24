@@ -4,7 +4,7 @@
 ***
 ## **Desenvolvimento**
 ### Regras de padronização
-#### [Padronização](link)
+#### [Variáveis, Classes e Métodos](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Vari%C3%A1veis,-Classes-e-M%C3%A9todos)
 #### [Padronização](link)
 ***
 ## **Análise e Projeto**
