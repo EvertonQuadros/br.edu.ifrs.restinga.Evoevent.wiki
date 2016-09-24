@@ -6,8 +6,8 @@
 ***
 **Explicação das notações JAVADOC:**
 
-|Tag|Descrição|
-|:-:|---------|
+|Tag|Descrição|Classes|Construtores|Métodos|
+|:-:|---------|:-----:|:----------:|:-----:|
 |@author|Nome do desenvolvedor.|
 |@deprecated|Marca o método como deprecated.|
 |@throws|Documenta uma exceção lançada por um método.|
@@ -17,6 +17,7 @@
 |@see|Documenta uma associação a outro método ou classe.|
 |@since|Documenta quando o método foi adicionado a a classe.|
 |@version|Exibe o número da versão de uma classe ou um método.|
+
 ***
 **Exemplo JAVADOC em classe**
 
