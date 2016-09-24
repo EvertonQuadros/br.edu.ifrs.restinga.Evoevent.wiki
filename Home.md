@@ -8,16 +8,17 @@
 #### [br.edu.ifrs.restinga.Evoevent](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent)
 ***
 ### **Características do Projeto:**
-#### * **Liguagem Java Web**
-#### * **Netbeans IDE 8.1+**
-#### * **Java Server Faces (JSF)**
-#### * **Java Servlets**
-#### * **Hibernate**
-#### * **Maven**
-#### * **CSS**
-#### * **JavaScript**
-#### * **PrimeFaces**
-#### * **GitHub**
+* **Liguagem Java Web**
+* **Netbeans IDE 8.1+**
+* **Java Server Faces (JSF)**
+* **Java Servlets**
+* **Hibernate**
+* **Maven**
+* **CSS**
+* **JavaScript**
+* **PrimeFaces**
+* **GitHub**
+
 ***
 ### **Equipe de desenvolvimento:**
 #### [Éverton Quadros do Couto](https://github.com/EvertonQuadros)
