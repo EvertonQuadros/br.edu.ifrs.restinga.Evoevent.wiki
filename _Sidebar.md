@@ -1,8 +1,9 @@
 ****
 ## **Projeto Evoevent**
-#### [Tela Inicial](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki)
+#### [Sobre o projeto](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki)
 ***
 ## **Desenvolvimento**
+### Regras de padronização
 #### [Padronização](link)
 #### [Padronização](link)
 ***
