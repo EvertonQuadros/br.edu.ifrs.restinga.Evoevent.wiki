@@ -1,6 +1,7 @@
 ***
 ## **Projeto Evoevent**
-* [**Sobre o projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki) 
+* [**Sobre o projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki)
+ 
 ***
 ## **Desenvolvimento**
 * [**Estrutura do Projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padronizacao-de-nomes-do-projeto)
