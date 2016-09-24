@@ -4,9 +4,9 @@
 **Os seguintes tópicos da padronização:**
 * **Padrão Java**- Utilizaremos o padrão java;
 * **Separação** - Não utilizaremos separadores como underscores (exceto constantes), espaços em branco entre os nomes;
-* **Legibilidade** - Devemos apenas e ler entender do que se trata, não utilizaremos nomes como y,x,abc exceto para contadores.
-* **Composição** - Não utilizaremos nomes compostos com de, por, para, com, ou seja, em vez de botaoDeCadastro, utilizaremos botaoCadastrar.
-* **Português** - Evitaremos utilizar nomes em inglês o outra linguagem a não ser que o nome em inglês seja mais informativo que em português como get, set e is por exemplo.
+* **Legibilidade** - Devemos apenas ler e entender do que se trata, não utilizaremos nomes como y,x,abc exceto para contadores;
+* **Composição** - Não utilizaremos nomes compostos com de, por, para, com, ou seja, em vez de botaoDeCadastro, utilizaremos botaoCadastrar;
+* **Português** - Evitaremos utilizar nomes em inglês o outra linguagem a não ser que o nome em inglês seja mais informativo que em português como get, set e is por exemplo;
 
 ***
 ### **Variáveis**
