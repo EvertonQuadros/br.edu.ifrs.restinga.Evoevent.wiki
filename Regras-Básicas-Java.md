@@ -1,5 +1,5 @@
 ***
-## Regras Básicas do java de padronização
+## Regras Básicas do java
 ***
 ### Pacotes 
 ***
