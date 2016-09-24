@@ -11,4 +11,9 @@ Todo commit possui um título e um corpo (descrição). O título deve ser objet
 * **correção** para correção de bugs ou refatoração de código;
 
 O título deve ser composto da data no formato dd/mm/aa ou dd/mm/aaaa e o tipo do commit realizado. A descrição deve conter em detalhes o que o commit está realizando, ou alterando respectivamente e o que será afetado se for o caso.
+***
+
+***
+
+
 
