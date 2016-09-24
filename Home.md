@@ -5,7 +5,7 @@
 #### O projeto abrange duas disciplinas do curso de análise e desenvolvimento de sistemas no 4º semestre, a Análise e Projeto e o Desenvolvimento I. O objetivo principal é que o sistema seja desenvolvido utilizando regras da boa programação e continue a ser construído na próxima disciplina do 5º semestre, para no final ser um sistema utilizável do ponto de vista da própria instituição.
 ***
 ### **Repositório central do projeto:**
-#### **br.edu.ifrs.restinga.Evoevent**
+#### [br.edu.ifrs.restinga.Evoevent](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent)
 ***
 ### **Características do Projeto:**
 #### * **Liguagem Java**
