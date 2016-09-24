@@ -7,7 +7,7 @@
 ### Regras de padronização
 #### [Padrão de nomes Java](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-B%C3%A1sicas-Java)
 #### [Padrão de nomes do projeto](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padronizacao-de-nomes-do-projeto)
-#### [Padronização](link)
+#### [Documentação JAVADOC](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Documenta%C3%A7%C3%A3o-JAVADOC)
 ***
 ## **Análise e Projeto**
 ### Diagramas
