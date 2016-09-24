@@ -30,3 +30,7 @@
 
 ![JAVADOC em método](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/javadoc.png)
 ***
+**Exemplo JAVADOC em construtor**
+
+![JAVADOC em método](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/javadoc3.png)
+***
