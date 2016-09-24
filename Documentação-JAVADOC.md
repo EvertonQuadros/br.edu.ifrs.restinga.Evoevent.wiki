@@ -8,15 +8,15 @@
 
 |Tag|Descrição|Classes|Construtores|Métodos|
 |:-:|---------|:-----:|:----------:|:-----:|
-|@author|Nome do desenvolvedor.|
-|@deprecated|Marca o método como deprecated.|
-|@throws|Documenta uma exceção lançada por um método.|
-|@exception|O mesmo que o @throws.|
-|@param|Define um parâmetro do método. Requerido para cada parâmetro.|
-|@return|Documenta o valor de retorno.|
-|@see|Documenta uma associação a outro método ou classe.|
-|@since|Documenta quando o método foi adicionado a a classe.|
-|@version|Exibe o número da versão de uma classe ou um método.|
+|@author|Nome do desenvolvedor.|necessário|opcional|opcional|
+|@deprecated|Marca o método como fora de uso(obsoleto).|N/A|opcional|necessário|
+|@throws|Documenta uma exceção lançada por um método.|necessário|N/A|necessário|
+|@exception|O mesmo que o @throws.|necessário|N/A|necessário|
+|@param|Define um parâmetro do método. Requerido para cada parâmetro.|necessário|necessário|necessário|
+|@return|Documenta o valor de retorno.|N/A|N/A|necessário|
+|@see|Documenta uma associação a outro método ou classe.|opcional|opcional|opcional|
+|@since|Documenta quando o método foi adicionado a a classe.|opcional|opcional|opcional|
+|@version|Exibe o número da versão de uma classe ou um método.|opcional|opcional|opcional|
 
 ***
 **Exemplo JAVADOC em classe**
