@@ -17,7 +17,7 @@
 #### * **GitHub**
 ***
 ### **Equipe de desenvolvimento:**
-#### **Éverton Quadros do Couto**
+#### [Éverton Quadros do Couto](https://github.com/EvertonQuadros)
 #### **Carlos Conceição**
 ***
 ### **Nome do projeto:**
