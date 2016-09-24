@@ -7,7 +7,7 @@
 **Explicação das notações JAVADOC:**
 
 |Tag|Descrição|
-|:-:|:-------:|
+|:-:|---------|
 |@author|Nome do desenvolvedor.|
 |@deprecated|Marca o método como deprecated.|
 |@throws|Documenta uma exceção lançada por um método.|
