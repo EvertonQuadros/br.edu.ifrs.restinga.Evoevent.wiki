@@ -8,7 +8,7 @@
 #### [br.edu.ifrs.restinga.Evoevent](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent)
 ***
 ### **Características do Projeto:**
-#### * **Liguagem Java**
+#### * **Liguagem Java Web**
 #### * **Netbeans IDE 8.1+**
 #### * **Java Server Faces (JSF)**
 #### * **Java Servlets**
