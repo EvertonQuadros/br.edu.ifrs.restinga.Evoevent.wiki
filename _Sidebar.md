@@ -14,7 +14,8 @@
 
 ***
 ## **Análise e Projeto**
-#### [Conceitual](link)
+* [**Diagrama Classe Conceitual**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Documenta%C3%A7%C3%A3o-JAVADOC)
+
 ### Diagramas
 #### [Caso1](link)
 #### [Caso2](link)
