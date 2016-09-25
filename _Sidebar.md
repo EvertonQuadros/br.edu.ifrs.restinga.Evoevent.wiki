@@ -17,7 +17,7 @@
 * [**Product Backlog**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Product-Backlog)
 
 ### Sprint Backlog
-* [**Sprint 1**](link)
+* [**Sprint 1**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Sprint-1)
 
 ### Diagramas
 * [**Diagrama de Classe Conceitual**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Diagrama-de-Classe-Conceitual)
