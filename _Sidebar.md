@@ -22,9 +22,9 @@
 ### Diagramas
 * [**Diagrama de Classe Conceitual**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Diagrama-de-Classe-Conceitual)
 
-### Modelos
-#### [Caso1](link)
-#### [Caso2](link)
+#### Diagramas de Caso de Uso
+* **Em breve**
+
 ### Prototipação
 #### [Tela x](link)
 #### [Tela y](link)
