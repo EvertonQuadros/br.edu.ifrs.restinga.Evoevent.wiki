@@ -60,12 +60,27 @@
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
+|T01|Implementar `JSF` da tela de perfil do usuário||||
+|T02|Criar `Template` padrão para tela de perfis de usuário||||
+|T03|Aplicar `Template` padrão a tela de perfil de usuário||||
+|T04|Adicionar/implementar operação de busca de cadastro por dados de sessão||||
+|T05|Preencher perfil do usuário com os dados da busca||||
+|T06|Realizar testes para validar a implementação da `US`||||
+
 
 ***
 **RF037: Adicionar Cadastro/Promoção**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
+|T01|Implementar `JSF` da tela de opções avançadas||||
+|T02|Aplicar `Template` padrão da tela de opções avançadas||||
+|T03|Listar todos cadastros aguardando avaliação do administrador
+|T04|Adicionar/implementar operação de busca de cadastros aguardando avaliação||||
+|T05|Adicionar/implementar operação alteração de cadastro (aceito)||||
+|T06|Adicionar/implementar operação para remoção de cadastro (recusado)||||
+|T07|integrar notificação via e-mail para endereço de e-mail do cadastro||||
+|T08|Realizar testes para validar a implementação da `US`||||
 
 ***
 ***
