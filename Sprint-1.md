@@ -16,4 +16,19 @@
 |U02|Modelar diagrama de caso de uso|||U – tarefa Padrão para as Us's.|
 |U03|Refinar diagrama de classes para a implementação da funcionalidade e adicionar métodos|||U – tarefa Padrão para as Us's.|
 ***
+**RF002: Cadastrar Usuário**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
+|T01|Modelar as classes do banco de dados|||
+|T02|Desenvolver primeiras classes de modelo e ligação do projeto com `Hibernate`|||
+|T03|Desenvolver `JSF` da tela inicial (home)|||
+|T04|Integrar template ao `JSF` da tela inicial|||
+|T05|Desenvolver formulário padrão com os dados para cadastro do usuário|||
+|T06|Realizar validações nos campos do formulário em `JavaScript`|||
+|T07|Adicionar/implementar operação de cadastro de usuário|||
+|T08|Integrar formulário ao banco de dados|||
+|T09|Realizar testes para validar a implementação da US|||
+
+***
 
