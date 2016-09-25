@@ -3,7 +3,7 @@
 ***
 ### Pacotes 
 ***
-O prefixo do nome do pacote deve ser único, deve sempre ser escrito em letras minúsculas todo `ASCII` e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, códigos de duas letras identificando os países, tal como especificado na norma ISO 3166, 1981. Componentes subsequentes do nome do pacote varia de acordo com uma organização próprias convenções de nomenclatura internos. Tais convenções podem especificar que certos componentes do nome do diretório haver divisão, departamento, projeto, máquina, ou nomes de login.
+O prefixo do nome do pacote deve ser único, deve sempre ser escrito em letras minúsculas todo `ASCII` e deve ser um dos nomes de domínio de nível superior, atualmente com, edu, gov, mil, net, org, códigos de duas letras identificando os países, tal como especificado na norma `ISO 3166`, 1981. Componentes subsequentes do nome do pacote varia de acordo com uma organização próprias convenções de nomenclatura internos. Tais convenções podem especificar que certos componentes do nome do diretório haver divisão, departamento, projeto, máquina, ou nomes de login.
 
 **Ex:** 
 * **com.sun.eng** 
