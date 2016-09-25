@@ -51,6 +51,8 @@ Para aceitarmos uma tarefa, primeiro precisamos escolher uma tarefa que ainda n�
 
 ![Tela Tutorial 4 - Detalhes de uma Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa4.png)
 
+Essa tela é onde poderemos criar comentários sobre a tarefa, o que foi feito, quais dificuldades tivemos, ou alguma dúvida e também onde fecharemos a tarefa quando concluirmos. As partes relacionadas ao comentários foram circuladas em **`azul`**, é importante que ao concluirmos uma tarefa, coloquemos um comentário com a data e um frase que ajude a entender o que foi feito para validar essa tarefa em caso de exigências na coluna **`Como Demonstrar`** do nosso **`Product Backlog`**. Após a criação do comentário de finalização e termos concluído a tarefa, poderemos fechar a tarefa clicando no botão **`Close Issue`** circulado em **`vermelho`**, para sinalizar que a tarefa foi finalizada.
+***
 
 
 
