@@ -6,5 +6,6 @@ Escolha uma imagem clicando no link da tabela abaixo:
 |:--:|:------------:|:-------:|
 |[**`Home 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao1v1.png)|`Home versão 1`|Protótipo da `Home` como **Visitante**.|
 |[**`Home 2`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao2v1.png)|`Home versão 2`|Protótipo da `Home` como **Usuário Autenticado**.|
-|[**`Evento 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao3v1.png)|`Evento versão 1`|Protótipo de tela `Evento` quando um  **`Usuário Autenticado`** visualiza um evento em detalhes.|
+|[**`Evento 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao3v1.png)|`Evento versão 1`|Protótipo de tela `Evento` na aba **`Apresentação`**.|
+|[**`Evento 3`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao4v1.png)|`Evento versão 3`|Protótipo de tela `Evento` na aba  **`Submissões`**.|
 
