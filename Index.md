@@ -11,5 +11,5 @@ Sessão de índice de imagens das telas prototipadas, essa seção oferece um li
 |[**`Evento 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao3v1.png)|`Evento versão 1`|Protótipo de `Evento` na aba **`Apresentação`**.|
 |[**`Evento 3`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao4v1.png)|`Evento versão 3`|Protótipo de `Evento` na aba  **`Submissões`**.|
 |[**`Busca Perfil 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao5v1.png)|`Busca Perfil versão 1`|Protótipo de `Busca Perfil` na busca padrão de perfis como **`Usuário Autenticado`**.|
-|[**`Perfil 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao6v1.png)|`Perfil versão 1`|Protótipo de `Perfil` onde um **`Usuário Autenticado`** visualiza seu perfil no sistema.|
+|[**`Perfil 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao6v1.png)|`Perfil versão 1`|Protótipo de `Perfil` onde um **`Usuário Autenticado`** visualiza seu perfil no sistema utilizando a aba **`Geral`**.|
 
