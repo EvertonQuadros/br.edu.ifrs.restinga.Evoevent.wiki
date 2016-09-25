@@ -32,3 +32,7 @@
 ## **`Controle de Versão`**
 * [**Regras do versionamento**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-de-versionamento)
 * **`Versão 0.1.0.0`**
+
+***
+## **`Documentos Úteis`**
+* [**Planejamento Iteração I**](link)
