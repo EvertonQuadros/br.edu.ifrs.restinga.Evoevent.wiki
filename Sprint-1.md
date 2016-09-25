@@ -11,7 +11,7 @@
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
 |P01|Preparar ambiente de desenvolvimento (`GitHub`, `IDE` e outras ferramentas)|||P - Tarefa Padrão do Projeto na `Sprint`|
-|P02|Definir padrões (`templates`, `estilos`, `FrameWorks`...)|||P - Tarefa Padrão do Projeto na `Sprint`|
+|P02|Definir padrões (`Templates`, `Estilos`, `FrameWorks`...)|||P - Tarefa Padrão do Projeto na `Sprint`|
 |U01|Escrever estória de usuário|||U – tarefa Padrão para as funcionalidades.|
 |U02|Modelar diagrama de caso de uso|||U – tarefa Padrão para as Us's.|
 |U03|Refinar diagrama de classes para a implementação da funcionalidade e adicionar métodos|||U – tarefa Padrão para as Us's.|
@@ -31,4 +31,41 @@
 |T09|Realizar testes para validar a implementação da US|||
 
 ***
+**RF032: Notificar Email**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
+|T01|Implementar módulo de notificação por `e-mail`||||
+|T02|realizar validações referentes ao envio de `e-mail` (verificar validade dos dados)||||
+|T03|Realizar testes para validar a implementação da US||||
+
+***
+**RF032: Notificar Email**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
+
+***
+**RF032: Notificar Email**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
+
+***
+**RF032: Notificar Email**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
+
+***
+**RF032: Notificar Email**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
+
+***
+**RF032: Notificar Email**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
 
