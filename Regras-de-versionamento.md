@@ -6,5 +6,5 @@
 |:--:|:-------:|:-------------:|
 |Crítica|Atualização de grandes alterações em funcionalidades|X.0.0.0|
 |Maior|Atualização importante de edição de funcionalidades|0.X.0.0|
-|Minor|Atualizações menores de edição ou refatoração de funcionalidades|0.0.X.0|
+|Menor|Atualizações menores de edição ou refatoração de funcionalidades|0.0.X.0|
 |corretiva|Atualização corretiva de bugs ou refatorações menores|0.0.0.X|
