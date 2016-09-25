@@ -65,7 +65,7 @@
 ### **Definição dos Beans**
 A definição dos nossos ´Beans´ serão especificada em dois partes, o **nome da classe** e o **nome escopo**, a ideia é que possamos entender e facilitar a leitura do nosso código durante a implementação das nossas funcionalidades mesmo quando o projeto estiver maior. Poderemos saber por exemplo apenas de ler o nome de um `Bean` se ele é de `CRUD` ou auxiliar.
 * **Nome Classe:** é o nome padrão da classe que vamos definir dentro do nosso projeto.
-* **Nome Escopo:** é o nome que definimos dentro da classe ´Bean´ através da notação **'@ManagedBean(name="")'**.
+* **Nome Escopo:** é o nome que definimos dentro da classe ´Bean´ através da notação **`@ManagedBean(name="")`**.
 * Definiremos 3 categorias de ´Beans´, esses ´Beans´ receberão nomes em um padrão e servirão para informar de que se trata nosso ´Bean´:
  * **`CRUD`:** autoexplicativo, esse Bean será específico para manipulação e realizará operações da nossa classe `CRUD`.
  * **Auxiliar**: são classes internas de um ´Bean´ e terão basicamente a função de ligar o nosso ´Bean´ a outras classes, esse tipo de `Bean` **não** realiza operações `CRUD`.
