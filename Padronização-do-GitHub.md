@@ -1,4 +1,4 @@
-### Padronização do GitHub
+### Padronização do `GitHub`
 
 Ao realizarmos operações utilizando o GitHub, precisamos ter certeza de algumas coisas, por exemplo, quando vamos começar a trabalhar em nosso ambiente de desenvolvimento precisamos ter certeza que estamos trabalhando na última versão do projeto, pois senão, poderemos estar fazendo coisas que já foram feitas no projeto por outra pessoa. Olhar atentamente a lista de tarefas também é importante, e marca-las quando concluídas. Porém quando acontece problemas no repositório precisamos ter um histórico de todas alterações que foram feitas e também para o versionamento do nosso projeto. 
 
