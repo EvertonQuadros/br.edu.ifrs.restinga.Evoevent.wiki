@@ -25,9 +25,9 @@
 ### `Diagramas de Caso de Uso`
 * **Em breve**
 
-### `Prototipação`
-#### [Tela x](link)
-#### [Tela y](link)
+### `Prototipação de Telas`
+* **Em breve**
+
 ***
 ## **`Controle de Versão`**
 * [**Regras do versionamento**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-de-versionamento)
