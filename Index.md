@@ -6,10 +6,10 @@ Sessão de índice de imagens das telas prototipadas, essa seção oferece um li
 
 |**Link**|**Nome da Tela**|**Descrição**|
 |:--:|:------------:|:-------:|
-|[**`Home 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao1v1.png)|`Home versão 1`|Protótipo da `Home` como **Visitante**.|
-|[**`Home 2`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao2v1.png)|`Home versão 2`|Protótipo da `Home` como **Usuário Autenticado**.|
-|[**`Evento 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao3v1.png)|`Evento versão 1`|Protótipo de `Evento` na aba **`Apresentação`**.|
-|[**`Evento 3`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao4v1.png)|`Evento versão 3`|Protótipo de `Evento` na aba  **`Submissões`**.|
+|[**`Home 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao1v1.png)|`Home versão 1`|Protótipo da `Home` como **`Visitante`**.|
+|[**`Home 2`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao2v1.png)|`Home versão 2`|Protótipo da `Home` como **`Usuário Autenticado`**.|
+|[**`Evento 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao3v1.png)|`Evento versão 1`|Protótipo de `Evento` na aba **`Apresentação`** como **`Usuário Autenticado`**.|
+|[**`Evento 3`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao4v1.png)|`Evento versão 3`|Protótipo de `Evento` na aba  **`Submissões`** como **`Usuário Autenticado`**.|
 |[**`Busca Perfil 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao5v1.png)|`Busca Perfil versão 1`|Protótipo de `Busca Perfil` na busca padrão de perfis como **`Usuário Autenticado`**.|
 |[**`Perfil 1`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao6v1.png)|`Perfil versão 1`|Protótipo de `Perfil` onde um **`Usuário Autenticado`** visualiza seu perfil na seção **`Informações Pessoais`** utilizando a aba **`Geral`**.|
 |[**`Perfil 2`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/prototipacao7v1.png)|`Perfil versão 2`|Protótipo de `Perfil` onde um **`Usuário Autenticado`** visualiza seu perfil na seção **`Trabalhos Submetidos`**.|
