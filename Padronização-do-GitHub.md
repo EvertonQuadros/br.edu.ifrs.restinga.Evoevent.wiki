@@ -29,7 +29,7 @@ Ao clicarmos no link de **`Tarefas Sprint 1`** teremos acesso a todo o planejame
 
 ![Tela Tutorial 2 - Planejamento da Sprint](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2.png)
 
-Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a uma funcionalidade que estaremos implementando na `Sprint`dentro de cada colunas teremos notas seguidas da letra T (Tarefa) e um número 01 em diante. No nosso projeto sempre trabalharemos primeiro nas funcionalidades mais da esquerda, ou seja, nesse exemplo vamos começar pela funcionalidade `RF002` e seguiremos a tarefas de cima para baixo, do T01 para baixo conforme finalizarmos as tarefas. 
+Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a uma funcionalidade que estaremos implementando na `Sprint`dentro de cada colunas teremos notas seguidas da letra T (Tarefa) e um número 01 em diante. No nosso projeto sempre trabalharemos primeiro nas funcionalidades mais da esquerda, ou seja, nesse exemplo vamos começar pela funcionalidade `RF002` e seguiremos a tarefas de cima para baixo, do `T01` para baixo conforme finalizarmos as tarefas. 
 
 **Tarefas `Pendentes` estão com o `nome cinza` e um `símbolo quadrado` do lado do nome como na imagem abaixo:**
 
@@ -43,7 +43,7 @@ Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a um
 
 ![Tela Tutorial 2c - Tarefa Concluída](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2c.png)
 
-
+Para aceitarmos uma tarefa, primeiro precisamos escolher uma tarefa que ainda não foi aceita ou concluída, seguindo o nosso fluxo da esquerda para direita e de cima para baixo, escolheremos a funcionalidade `RF002` e a tarefa `T02`. Para aceitarmos essa tarefa precisamos clicar em no ícone  
 
 
 
