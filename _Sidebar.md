@@ -4,7 +4,7 @@
  
 ***
 ## **`Desenvolvimento`**
-* [**Estrutura do Projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padronizacao-de-nomes-do-projeto)
+* [**Estrutura do Projeto**](link)
 
 ### `Regras de padronização`
 * [**Regras básicas java**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-B%C3%A1sicas-Java)
