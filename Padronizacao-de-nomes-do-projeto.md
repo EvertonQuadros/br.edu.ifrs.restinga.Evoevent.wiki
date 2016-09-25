@@ -13,53 +13,53 @@
 ***
 #### 
 **Ex:** 
-* numeroImpar, 
-* itemSelecionado, 
-* botaoCadastrar, 
-* painelLogin
+* **numeroImpar** 
+* **itemSelecionado**
+* **botaoCadastrar** 
+* **painelLogin**
 
 ***
 ### **Constantes**
 ***
 #### 
 **Ex:** 
-* MASCARA_NUMERO, 
-* OPCAO_PADRAO, 
-* VALOR_INTEIRO, 
-* VALIDADOR
+* **MASCARA_NUMERO** 
+* **OPCAO_PADRAO** 
+* **VALOR_INTEIRO** 
+* **VALIDADOR**
 
 ***
 ### **Classes**
 ***
 #### 
 **Ex:** 
-* OperacaoLivro, 
-* Dao, 
-* Crud, 
-* Livro, 
-* OperacoesMatematicas
+* **OperacaoLivro** 
+* **Dao** 
+* **Crud** 
+* **Livro** 
+* **OperacoesMatematicas**
 
 ***
 ### **Métodos**
 ***
 #### 
 **Ex:** 
-* cadastrarLivro(),
-* getNome(),
-* isVazio(),
-* buscaLivros(),
-* calculaPotencia();
+* **cadastrarLivro()**
+* **getNome()**
+* **isVazio()**
+* **buscaLivros()**
+* **calculaPotencia()**
 
 ***
 ### **Pacotes e Pastas**
 ***
 #### 
 **Ex:** 
-* css,
-* templates,
-* beans,
-* utils,
-* persistencia.scripts;
+* **css**
+* **templates**
+* **beans**
+* **utils**
+* **persistencia.scripts**
 
 ***
 ### **Nomenclatura dos beans**
