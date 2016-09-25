@@ -40,32 +40,23 @@
 |T03|Realizar testes para validar a implementação da US||||
 
 ***
-**RF032: Notificar Email**
+**RF001: Efetuar Autenticação**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
 
 ***
-**RF032: Notificar Email**
+**RF021: Visualizar Perfil**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
 
 ***
-**RF032: Notificar Email**
+**RF037: Adicionar Cadastro/Promoção**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
 
 ***
-**RF032: Notificar Email**
-
-|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
-|:-:|:-----|:----------:|:-------------:|:---------:|
-
 ***
-**RF032: Notificar Email**
-
-|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
-|:-:|:-----|:----------:|:-------------:|:---------:|
-
+**Fim do Sprint Backlog.**
