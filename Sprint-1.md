@@ -44,6 +44,16 @@
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
+|T01|Desenvolver `JSF` da tela inicial (`Home`) do usuário||||
+|T02|Implementar tela (caixa de diálogo) na `Home` para autenticar usuário||||
+|T03|Criar formulário de autenticação tela de autenticação||||
+|T04|Criar `Template` padrão para a tela de autenticação||||
+|T05|Aplicar `template` padrão a tela de autenticação||||
+|T06|Implementar validações na tela de autenticação em `JavaScript`||||
+|T07|Adicionar/implementar operação de busca de cadastro para realizar autenticação||||
+|T08|Tratar variáveis de sessão para guardar usuário autenticado no sistema||||
+|T09|Realizar testes para validar a implementação da `US`||||
+
 
 ***
 **RF021: Visualizar Perfil**
