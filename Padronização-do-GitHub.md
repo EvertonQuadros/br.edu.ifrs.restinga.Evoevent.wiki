@@ -31,15 +31,15 @@ Ao clicarmos no link de **`Tarefas Sprint 1`** teremos acesso a todo o planejame
 
 Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a uma funcionalidade que estaremos implementando na **`Sprint`** dentro de cada colunas teremos notas seguidas da letra T (Tarefa) e um número 01 em diante. No nosso projeto sempre trabalharemos primeiro nas funcionalidades mais da esquerda, ou seja, nesse exemplo vamos começar pela funcionalidade **`RF002`** e seguiremos a tarefas de cima para baixo, do **`T01`** para baixo conforme finalizarmos as tarefas. 
 
-**Tarefas **`Pendentes`** estão com o **`nome cinza`** e um **`símbolo quadrado`** do lado do nome como na imagem abaixo:**
+Tarefas **`Pendentes`** estão com o **`nome cinza`** e um **`símbolo quadrado`** do lado do nome como na imagem abaixo:**
 
 ![Tela Tutorial 2a - Tarefa Pendente](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2a.png)
 
-**Tarefas **`Aceitas`** estão com o **`nome azul`** e um **`círculo verde`** do lado do nome como na imagem abaixo:**
+Tarefas **`Aceitas`** estão com o **`nome azul`** e um **`círculo verde`** do lado do nome como na imagem abaixo:**
 
 ![Tela Tutorial 2b - Tarefa Aceita](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2b.png)
 
-**Tarefas **`Concluídas`** estão com o **`nome azul`** porém com um **`círculo vermelho`** do lado do nome como na imagem abaixo:**
+Tarefas **`Concluídas`** estão com o **`nome azul`** porém com um **`círculo vermelho`** do lado do nome como na imagem abaixo:**
 
 ![Tela Tutorial 2c - Tarefa Concluída](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2c.png)
 
