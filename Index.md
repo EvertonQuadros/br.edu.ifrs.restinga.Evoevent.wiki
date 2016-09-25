@@ -1,6 +1,6 @@
 ## Index de imagens
 ***
-Sessão de índice de imagens das telas prototipadas, essa seção oferece um link rápido entre as imagens das telas do projetos, todas as telas prototipadas devem ser adicionadas na tabela para facilitar a navegação no projeto.
+Sessão de índice de imagens das telas prototipadas, essa seção oferece um link rápido entre as imagens das telas do projetos, e todas as telas prototipadas devem ser adicionadas na tabela para facilitar a navegação no projeto.
 
 **Escolha uma imagem clicando no link da tabela abaixo:**
 
