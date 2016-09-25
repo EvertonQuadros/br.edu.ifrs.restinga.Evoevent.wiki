@@ -62,12 +62,22 @@
 * **persistencia.scripts**
 
 ***
-### **Nomenclatura dos beans**
+### **Definição dos Beans**
+A definição dos nossos ´Beans´ serão especificada em dois partes, o **nome da classe** e o **nome escopo**, a ideia é que possamos entender e facilitar a leitura do nosso código durante a implementação das nossas funcionalidades mesmo quando o projeto estiver maior. Poderemos saber por exemplo apenas de ler o nome de um `Bean` se ele é de `CRUD` ou auxiliar.
+* **Nome Classe:** é o nome padrão da classe que vamos definir dentro do nosso projeto.
+* **Nome Escopo:** é o nome que definimos dentro da classe ´Bean´ através da notação **'@ManagedBean(name="")'**.
+Definiremos 3 tipos de operações, essas operações terão um impacto no sistema e servirão para informar de que se trata nosso ´Bean´:
+* **`CRUD`:** autoexplicativo, esse Bean será específico para manipulação e realizará operações da nossa classe `CRUD`.
+* **Auxiliar**: são classes internas de um ´Bean´ e terão basicamente a função de ligar o nosso ´Bean´ a outras classes, esse tipo de `Bean` **não** realiza operações `CRUD`.
+* **Util**: são classes estáticas em sua maioria que realizam tarefas compartilhadas por todas as outras classes ou pelas que necessitarem da realização de tal tarefa, por exemplo, uma classe útil poderia ser uma classe para enviar `E-Mails` ou para realizar operações matemáticas.
+
 ***
-| Tipo do Bean  | Nome da classe bean| Nome do escopo              |Exemplos de nome da classe e nome (escopo) |
-|:-------------:|:------------------:|:---------------------------:|-------------------------------------------|
-| Crud          | Operacao + classe  |nome da classe               |OperacaoLivro (Livro)                      |
-| Auxiliar      | classe + Bean      |nome da classe + Bean        |LivroBean (LivroBean)                      |
-| Util          | classe + Util      |nome da classe maiúscula     |MatematicaUtil (MATEMATICA)                |
+### **Nomenclatura dos ´Beans´**
+***
+| **Tipo do `Bean`**  | **Nome da classe `Bean`**| **Nome do `Escopo`**             |**Exemplo de nome da `classe`** |**Exemplo de nome `Escopo`**|
+|:-------------:|:------------------:|:---------------------------:|---------------|---------------|
+| `Crud`          | Operacao + `classe`  |nome da `classe`               |OperacaoLivro  | Livro       |
+| `Auxiliar`      | `classe` + `Bean`      |nome da `classe` + `Bean`        |LivroBean      | LivroBean   |
+| `Util`          | `classe` + `Util`      |nome da `classe` maiúscula     |MatematicaUtil | MATEMATICA  |
 
 ***
