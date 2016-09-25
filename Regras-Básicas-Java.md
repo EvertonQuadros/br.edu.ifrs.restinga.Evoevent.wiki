@@ -13,7 +13,8 @@ O prefixo do nome do pacote deve ser único, deve sempre ser escrito em letras m
 ***
 ### Classes 
 ***
-Os nomes de classe devem ser substantivos, em maiúsculas e minúsculas com a primeira letra de cada palavra interna em maiúscula. Tente manter seus nomes de classe simples e descritivo. Sempre evite palavras ligadas , evite todas siglas e abreviaturas, seja semântico. 	
+Os nomes de classe devem ser substantivos, em maiúsculas e minúsculas com a primeira letra de cada palavra interna em maiúscula. Tente manter seus nomes de classe simples e descritivo. Sempre evite palavras ligadas , evite todas siglas e abreviaturas, seja semântico.
+ 	
 **Ex:** 
 * **class Raster** 
 * **class ImageSprite**
@@ -50,7 +51,8 @@ Os nomes de variáveis não deve começar com `underscore` `_` ou sinal de dóla
 ***
 ### Constants
 *** 	
-Os nomes de variáveis declaradas constantes de classes e de constantes `ANSI` deve ser todo em letras maiúsculas com palavras separadas por sublinhados `("_")`. 	
+Os nomes de variáveis declaradas constantes de classes e de constantes `ANSI` deve ser todo em letras maiúsculas com palavras separadas por sublinhados `("_")`.
+ 	
 **Ex:** 
 * **static final int MIN_WIDTH = 4**
 * **static final int MAX_WIDTH = 999**
