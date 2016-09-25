@@ -24,21 +24,21 @@
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
 |:------|:------|:-------------:|:----------------------|:----:|				
-RF011	Submeter Inscrição	Crítico		O sistema deve requisitar inscrição em evento preenchida pelo usuário para o gerente do evento dono.
-RF012	Submeter Trabalho	Crítico		O sistema deve enviar uma submissão de trabalho para o gerente do evento dono.
-RF013	Editar Inscrição/Trabalho	Útil		O sistema deve requisitar alterações ao gerente de eventos em uma inscrição/trabalho dentro da data limite do evento realizada pelo usuário.
-RF014	Cancelar Inscrição/Trabalho	Útil		O sistema deve requisitar ao gerente de eventos o cancelamento de uma inscrição/trabalho enviado pelo usuário dentro da data limite.
+|RF011|Submeter Inscrição|Crítico||O sistema deve requisitar inscrição em evento preenchida pelo usuário para o gerente do evento dono.|
+|RF012|Submeter Trabalho|Crítico||O sistema deve enviar uma submissão de trabalho para o gerente do evento dono.|
+|RF013|Editar Inscrição/Trabalho|Útil||O sistema deve requisitar alterações ao gerente de eventos em uma inscrição/trabalho dentro da data limite do evento realizada pelo usuário.|
+|RF014|Cancelar Inscrição/Trabalho|Útil||O sistema deve requisitar ao gerente de eventos o cancelamento de uma inscrição/trabalho enviado pelo usuário dentro da data limite.|
 			
 **MÓDULO 4:** Revisão de Trabalho
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
 |:------|:------|:-------------:|:----------------------|:----:|		
-RF015	Designar Revisor/Requisitar Designação de Revisor	Crítico		O sistema deve notificar um usuário de uma designação para Revisor, requisitar ao gerente de eventos o cadastro como revisor de trabalhos.
-RF016	Listar Trabalhos Submetidos	Crítico		O sistema deve listar todos os trabalhos submetidos no presente evento ao usuário (gerente de eventos/revisor) de acordo com os filtros escolhidos(Data submissão, nome usuário, nome trabalho, área/subárea, revisor...).
-RF017	Aceitar Trabalho/Inscrição 	Crítico		O sistema deve permitir que o revisor avalia a validade de um trabalho através de uma avaliação prévia do trabalho submetido, aceitando o trabalho é enviado para o evento para ser revisado ou é enviada uma requisição para posterior edição do trabalho pelo usuário. O mesmo ocorre com a inscrição.
-RF018	Avaliar Submissão	Crítico		O sistema deve permitir o revisor avaliar um trabalho submetido e designado a esse revisor, permitindo edições, comentários, notas, etc...
-RF019	Remover Revisor	Crítico		O sistema deve remover um usuário (revisor) escolhido pelo gerente, o usuário afetado deve receber uma notificação.
-RF020	Requisitar Cancelamento de Designação do Revisor	Importante		O sistema deve requisitar pelo usuário designado a remoção como revisor ao gerente.
+|RF015|Designar Revisor/Requisitar Designação de Revisor|Crítico||O sistema deve notificar um usuário de uma designação para Revisor, requisitar ao gerente de eventos o cadastro como revisor de trabalhos.|
+|RF016|Listar Trabalhos Submetidos|Crítico||O sistema deve listar todos os trabalhos submetidos no presente evento ao usuário (gerente de eventos/revisor) de acordo com os filtros escolhidos(Data submissão, nome usuário, nome trabalho, área/subárea, revisor...).|
+|RF017|Aceitar Trabalho/Inscrição|Crítico||O sistema deve permitir que o revisor avalia a validade de um trabalho através de uma avaliação prévia do trabalho submetido, aceitando o trabalho é enviado para o evento para ser revisado ou é enviada uma requisição para posterior edição do trabalho pelo usuário. O mesmo ocorre com a inscrição.|
+|RF018|Avaliar Submissão|Crítico||O sistema deve permitir o revisor avaliar um trabalho submetido e designado a esse revisor, permitindo edições, comentários, notas, etc...|
+|RF019|Remover Revisor|Crítico||O sistema deve remover um usuário (revisor) escolhido pelo gerente, o usuário afetado deve receber uma notificação.|
+|RF020|Requisitar Cancelamento de Designação do Revisor|Importante||O sistema deve requisitar pelo usuário designado a remoção como revisor ao gerente.|
 			
 **MÓDULO 5:** Perfis
 
