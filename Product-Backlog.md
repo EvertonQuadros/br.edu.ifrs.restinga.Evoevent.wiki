@@ -44,33 +44,36 @@
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
 |:------|:------|:-------------:|:----------------------|:----:|			
-RF021	Visualizar Perfil	Crítico		O sistema deve permitir o usuário da presente conta, visualizar os detalhes do seu perfil, de campos como nome, idade, profissão, currículo acadêmico, tipo de conta, configurações, filtros, etc...
-RF022	Editar Perfil	Importante		O sistema deve permitir que o usuário dono da conta possa alterar alguns campos do seu perfil mas não campos importantes como tipo de conta, nome e cpf/rg.
-RF023	Buscar Perfil	Útil		O sistema deve permitir a busca de um perfil realizada por um usuário de acordo com o filtro preenchido (nome, profissão, eventos, tipo de conta...).
-RF024	Denunciar Perfil	Útil		O sistema deve enviar uma denúncia preenchida por um usuário com os dados (motivo e descrição) referênciada a uma conta para o administrador do sistema.
-RF025	Exibir Requisição/Mensagem/Notificação	Crítico		O sistema deve exibir para o usuário todas as requisições, mensagens ou notificações pertencentes a sua conta em uma lista e permitir que usuário detalhe esses dados.
-RF026	Responder Requisição/Mensagem	Crítico		O sistema deve enviar resposta de uma requisição ou mensagem preenchida pelo usuário, ao destinatário, no caso de um requisição a resposta na inclusão ou exclusão automática do objeto (motivo) em questão.
-RF027	Deletar Requisição/Mensagem	Útil		 O sistema deve permitir a exclusao de uma requisição/mensagem pelo usuário. Obs: requisições excluídas sem resposta são automaticamente recusadas pelo usuário respondidas automaticamente com “Excluído pelo usuário”.
-RF028	Adicionar Contato	Útil		 O sistema deve enviar uma requisição de contato (ligação) para outro usuário. A ligação só é efetivada se o outro usuário aceitar responder positivamente a requisição.
+|RF021|Visualizar Perfil|Crítico||O sistema deve permitir o usuário da presente conta, visualizar os detalhes do seu perfil, de campos como nome, idade, profissão, currículo acadêmico, tipo de conta, configurações, filtros, etc...|
+|RF022|Editar Perfil|Importante||O sistema deve permitir que o usuário dono da conta possa alterar alguns campos do seu perfil mas não campos importantes como tipo de conta, nome e cpf/rg.|
+|RF023|Buscar Perfil|Útil||O sistema deve permitir a busca de um perfil realizada por um usuário de acordo com o filtro preenchido (nome, profissão, eventos, tipo de conta...).|
+|RF024|Denunciar Perfil|Útil||O sistema deve enviar uma denúncia preenchida por um usuário com os dados (motivo e descrição) referenciada a uma conta para o administrador do sistema.|
+|RF025|Exibir Requisição/Mensagem/Notificação|Crítico||O sistema deve exibir para o usuário todas as requisições, mensagens ou notificações pertencentes a sua conta em uma lista e permitir que usuário detalhe esses dados.|
+|RF026|Responder Requisição/Mensagem|Crítico||O sistema deve enviar resposta de uma requisição ou mensagem preenchida pelo usuário, ao destinatário, no caso de um requisição a resposta na inclusão ou exclusão automática do objeto (motivo) em questão.|
+|RF027|Deletar Requisição/Mensagem|Útil||O sistema deve permitir a exclusão de uma requisição/mensagem pelo usuário. Obs: requisições excluídas sem resposta são automaticamente recusadas pelo usuário respondidas automaticamente com “Excluído pelo usuário”.|
+|RF028|Adicionar Contato|Útil||O sistema deve enviar uma requisição de contato (ligação) para outro usuário. A ligação só é efetivada se o outro usuário aceitar responder positivamente a requisição.|
 				
 **MÓDULO 6:** Notificações
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
 |:------|:------|:-------------:|:----------------------|:----:|		
-RF029	Notificar Perfil	Crítico		O sistema deve gerar notificação com informações (tipo,destinatário, data, hora e descrição) para o usuário.
-RF030	Requisitar Perfil	Crítico		O sistema deve gerar ou encaminhar um formulário de requisição com informações (tipo, destinatário, data, hora e descrição) para o usuário destino. Esse tipo de formulário exige uma resposta.
-RF031	Notificar Evento	Crítico		O sistema deve notificar todos usuários inscritos em evento.
-RF032	Notificar Email	Crítico		O sistema deve notificar o email de um visitante referente ao cadastro de um perfil.
+|RF029|Notificar Perfil|Crítico||O sistema deve gerar notificação com informações (tipo,destinatário, data, hora e descrição) para o usuário.|
+|RF030|Requisitar Perfil|Crítico||O sistema deve gerar ou encaminhar um formulário de requisição com informações (tipo, destinatário, data, hora e descrição) para o usuário destino. Esse tipo de formulário exige uma resposta.|
+|RF031|Notificar Evento|Crítico||O sistema deve notificar todos usuários inscritos em evento.|
+|RF032|Notificar Email|Crítico||O sistema deve notificar o email de um visitante referente ao cadastro de um perfil.|
 				
 **MÓDULO 7:** Administração
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
 |:------|:------|:-------------:|:----------------------|:----:|			
-RF033	Exibir/Responder Requisições/Denúncias	Crítico		O sistema deve exibir todas as requisições enviadas aos administradores de acordo com o filtro escolhido(respondido?, data de envio, expirados, por usuário, por tipo de requisição...) e permitir que uma requisição/denúncia sem resposta possa ser respondida por um administrador.
-RF034	Adicionar Novos Atributos (Área e Subárea)	Crítico		O sistema deve adicionar novos atributos de uma requisição enviada por um gerente/revisor e aceita pelo administador, no banco de dados.
-RF035	Listar Atributos (Áreas e Subáreas	Importante		O sistema deve listar todos os atributos cadastrados no sistema, de acordo com o filtro escolhido pelo administrador do sistema.
-RF036	Editar Atributos (Área e Subárea)	Importante		O sistema deve editar um atributo de área ou subárea escolhido na listagem de atributos pelo administrador. Obs: durante o aceite da edição todos os eventos impactados pelo alteração devem ser notificados.
-RF037	Adicionar Cadastro/Promoção	Crítico		O sistema deve adicionar um cadastro/promoção requisitada pelo usuário e aceita pelo administrador.
-RF038	Remover Cadastro/Promoção	Importante		O sistema deve permitir que o administrador revogue(remova) uma promoção ou cadastro realizado por um usuário no sistema. A revogação de um cadastro deve remover o usuário como gerente/revisor de todos os eventos relacionados.
-RF039	Editar Evento	Importante		O sistema deve permitir que o administrador edite uma informação (fora da data limite) de um evento requisitado ou não pelo gerente do evento. Obs: a alteração de um evento gera uma notificação de evento.
-RF040	Cancelar Evento	Útil		O sistema deve remover um evento escolhido pelo administrador ou requisitado por um usuário. Obs: a remoção de um evento gera uma notaficação de evento.
+|RF033|Exibir/Responder Requisições/Denúncias|Crítico||O sistema deve exibir todas as requisições enviadas aos administradores de acordo com o filtro escolhido(respondido?, data de envio, expirados, por usuário, por tipo de requisição...) e permitir que uma requisição/denúncia sem resposta possa ser respondida por um administrador.|
+|RF034|Adicionar Novos Atributos (Área e Subárea)|Crítico||O sistema deve adicionar novos atributos de uma requisição enviada por um gerente/revisor e aceita pelo administrador, no banco de dados.|
+|RF035|Listar Atributos (Áreas e Subáreas)|Importante||O sistema deve listar todos os atributos cadastrados no sistema, de acordo com o filtro escolhido pelo administrador do sistema.|
+|RF036|Editar Atributos (Área e Subárea)|Importante||O sistema deve editar um atributo de área ou subárea escolhido na listagem de atributos pelo administrador. Obs: durante o aceite da edição todos os eventos impactados pelo alteração devem ser notificados.|
+|RF037|Adicionar Cadastro/Promoção|Crítico||O sistema deve adicionar um cadastro/promoção requisitada pelo usuário e aceita pelo administrador.|
+|RF038|Remover Cadastro/Promoção|importante||O sistema deve permitir que o administrador revogue(remova) uma promoção ou cadastro realizado por um usuário no sistema. A revogação de um cadastro deve remover o usuário como gerente/revisor de todos os eventos relacionados.|
+|RF039|Editar Evento|Importante||O sistema deve permitir que o administrador edite uma informação (fora da data limite) de um evento requisitado ou não pelo gerente do evento. Obs: a alteração de um evento gera uma notificação de evento.|
+|RF040|Cancelar Evento|Útil||O sistema deve remover um evento escolhido pelo administrador ou requisitado por um usuário. Obs: a remoção de um evento gera uma notificação de evento.|
+
+***
+**Fim do Product Backlog
