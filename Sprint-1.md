@@ -12,4 +12,3 @@
 |:-|:-----|:----------:|:-------------:|:---------:|
 |P01|Preparar ambiente de desenvolvimento (GitHub, IDE e outras ferramentas)||||
 |P02|Definir padrões (templates, estilos, frameworks...)||||
-
