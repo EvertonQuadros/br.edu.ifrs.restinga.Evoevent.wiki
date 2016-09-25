@@ -76,8 +76,8 @@ A definição dos nossos ´Beans´ serão especificada em dois partes, o **nome 
 ***
 | **Tipo do `Bean`**  | **Nome da classe `Bean`**| **Nome do `Escopo`**             |**Exemplo de nome da `classe`** |**Exemplo de nome `Escopo`**|
 |:-------------:|:------------------:|:---------------------------:|---------------|---------------|
-| `Crud`          | Operacao + `classe`  |nome da `classe`               |OperacaoLivro  | Livro       |
-| `Auxiliar`      | `classe` + `Bean`      |nome da `classe` + `Bean`        |LivroBean      | LivroBean   |
-| `Util`          | `classe` + `Util`      |nome da `classe` maiúscula     |MatematicaUtil | MATEMATICA  |
+| `Crud`          | Operacao + nome da`classe`  |nome da `classe`               |OperacaoLivro  | Livro       |
+| `Auxiliar`      | nome da `classe` + `Bean`      |nome da `classe` + `Bean`        |LivroBean      | LivroBean   |
+| `Util`          | nome da `classe` + `Util`      |nome da `classe` maiúscula     |MatematicaUtil | MATEMATICA  |
 
 ***
