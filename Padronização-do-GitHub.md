@@ -31,4 +31,5 @@ Ao clicarmos no link de **`Tarefas Sprint 1`** teremos acesso a todo o planejame
 
 Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a uma funcionalidade que estaremos implementando na `Sprint`dentro de cada colunas teremos notas seguidas da letra T (Tarefa) e um número 01 em diante. No nosso projeto sempre trabalharemos primeiro nas funcionalidades mais da esquerda, ou seja, nesse exemplo vamos começar pela funcionalidade `RF002` e seguiremos a tarefas de cima para baixo, do T01 para baixo conforme finalizarmos as tarefas. 
 
-** Tarefas aceitas tem o nome em azul e um símbolo verde do lado do nome.
+** Tarefas sem atribuição estão com o nome cinza e um símbolo quadrado do lado do nome como na imagem abaixo:**
+
