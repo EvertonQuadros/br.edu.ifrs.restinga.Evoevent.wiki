@@ -31,12 +31,12 @@
 |T09|Realizar testes para validar a implementação da US|||
 
 ***
-**RF032: Notificar Email**
+**RF032: Notificar E-Mail**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Implementar módulo de notificação por `e-mail`||||
-|T02|realizar validações referentes ao envio de `e-mail` (verificar validade dos dados)||||
+|T01|Implementar módulo de notificação por `E-Mail`||||
+|T02|realizar validações referentes ao envio de `E-Mail` (verificar validade dos dados)||||
 |T03|Realizar testes para validar a implementação da US||||
 
 ***
@@ -79,7 +79,7 @@
 |T04|Adicionar/implementar operação de busca de cadastros aguardando avaliação||||
 |T05|Adicionar/implementar operação alteração de cadastro (aceito)||||
 |T06|Adicionar/implementar operação para remoção de cadastro (recusado)||||
-|T07|integrar notificação via e-mail para endereço de e-mail do cadastro||||
+|T07|integrar notificação via `E-Mail` para endereço de e-mail do cadastro||||
 |T08|Realizar testes para validar a implementação da `US`||||
 
 ***
