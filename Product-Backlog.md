@@ -12,13 +12,13 @@
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
 |:------|:------|:-------------:|:----------------------|:----:|				
-RF004	Agendar Eventos	Crítico		O sistema deve inscrever um novo evento a partir de formulário preenchido por gerente de eventos.
-RF005	Editar Eventos	Importante		O sistema deve alterar os dados de um eventos a partir de alterações realizadas pelo gerente de eventos dentro do tempo de alterações válido.
-RF006	Listar Eventos	Crítico		O sistema deve listar todos os eventos para um usuário de acordo com o filtro escolhido (data, dono, tipo, área, subárea...).
-RF007	Detalhar Evento	Crítico		O sistema deve exibir os detalhes de um evento escolhido, como o número de participantes, áreas e subáreas, o tipo de evento, datas de inscrições e submissões, resumo do evento...).
-RF008	Adicionar Revisores	Crítico		O sistema deve requisitar uma conta de revisor, escolhida pelo gerente do evento ao evento.
-RF009	Listar Revisores	Importante		O sistema deve listar ao gerente de eventos todos os revisores, e de acordo com filtro (Disponíbilidade, nome, área/subárea de atuação, número de trabalhos revisados...).
-RF010	Requisitar Cadastro de áreas e subáreas	Importante		O sistema deve requisitar o cadastro de uma nova área ou subárea informado pelo gerente de eventos ou revisor no sistema.
+|RF004|Agendar Eventos|Crítico||O sistema deve inscrever um novo evento a partir de formulário preenchido por gerente de eventos.|
+|RF005|Editar Eventos|Importante||O sistema deve alterar os dados de um eventos a partir de alterações realizadas pelo gerente de eventos dentro do tempo de alterações válido.|
+|RF006|Listar Eventos|Crítico||O sistema deve listar todos os eventos para um usuário de acordo com o filtro escolhido (data, dono, tipo, área, subárea...).|
+|RF007|Detalhar Evento|Crítico||O sistema deve exibir os detalhes de um evento escolhido, como o número de participantes, áreas e subáreas, o tipo de evento, datas de inscrições e submissões, resumo do evento...).|
+|RF008|Adicionar Revisores|Crítico||O sistema deve requisitar uma conta de revisor, escolhida pelo gerente do evento ao evento.|
+|RF009|Listar Revisores|Importante||O sistema deve listar ao gerente de eventos todos os revisores, e de acordo com filtro (Disponíbilidade, nome, área/subárea de atuação, número de trabalhos revisados...).|
+|RF010|Requisitar Cadastro de áreas e subáreas|Importante||O sistema deve requisitar o cadastro de uma nova área ou subárea informado pelo gerente de eventos ou revisor no sistema.|
 			
 **MÓDULO 3:** Inscrições
 
