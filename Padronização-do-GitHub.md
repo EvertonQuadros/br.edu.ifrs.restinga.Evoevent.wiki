@@ -29,21 +29,30 @@ Ao clicarmos no link de **`Tarefas Sprint 1`** teremos acesso a todo o planejame
 
 ![Tela Tutorial 2 - Planejamento da Sprint](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2.png)
 
-Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a uma funcionalidade que estaremos implementando na `Sprint`dentro de cada colunas teremos notas seguidas da letra T (Tarefa) e um número 01 em diante. No nosso projeto sempre trabalharemos primeiro nas funcionalidades mais da esquerda, ou seja, nesse exemplo vamos começar pela funcionalidade `RF002` e seguiremos a tarefas de cima para baixo, do `T01` para baixo conforme finalizarmos as tarefas. 
+Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a uma funcionalidade que estaremos implementando na **`Sprint`** dentro de cada colunas teremos notas seguidas da letra T (Tarefa) e um número 01 em diante. No nosso projeto sempre trabalharemos primeiro nas funcionalidades mais da esquerda, ou seja, nesse exemplo vamos começar pela funcionalidade **`RF002`** e seguiremos a tarefas de cima para baixo, do **`T01`** para baixo conforme finalizarmos as tarefas. 
 
-**Tarefas `Pendentes` estão com o `nome cinza` e um `símbolo quadrado` do lado do nome como na imagem abaixo:**
+**Tarefas **`Pendentes`** estão com o **`nome cinza`** e um **`símbolo quadrado`** do lado do nome como na imagem abaixo:**
 
 ![Tela Tutorial 2a - Tarefa Pendente](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2a.png)
 
-**Tarefas `Aceitas` estão com o `nome azul` e um `círculo verde` do lado do nome como na imagem abaixo:**
+**Tarefas **`Aceitas`** estão com o **`nome azul`** e um **`círculo verde`** do lado do nome como na imagem abaixo:**
 
 ![Tela Tutorial 2b - Tarefa Aceita](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2b.png)
 
-**Tarefas `Concluídas` estão com o `nome azul` porém com um `círculo vermelho` do lado do nome como na imagem abaixo:**
+**Tarefas **`Concluídas`** estão com o **`nome azul`** porém com um **`círculo vermelho`** do lado do nome como na imagem abaixo:**
 
 ![Tela Tutorial 2c - Tarefa Concluída](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2c.png)
 
-Para aceitarmos uma tarefa, primeiro precisamos escolher uma tarefa que ainda não foi aceita ou concluída, seguindo o nosso fluxo da esquerda para direita e de cima para baixo, escolheremos a funcionalidade `RF002` e a tarefa `T02`. Para aceitarmos essa tarefa precisamos clicar em no ícone  
+Para aceitarmos uma tarefa, primeiro precisamos escolher uma tarefa que ainda não foi aceita ou concluída, seguindo o nosso fluxo da esquerda para direita e de cima para baixo, escolheremos a funcionalidade **`RF002`** e a tarefa **`T02`**. Para aceitarmos essa tarefa precisamos clicar em no ícone ![Ícone tutorial ](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefaicon.png) que está localizado do lado direito do nome da tarefa, como na imagem a seguir:
+
+![Tela Tutorial 3 - Submenu](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa3.png)
+
+**Escolhemos então a opção **`Convert To Issue`**, para aceitar a tarefa, assim que selecionarmos essa opção a tarefa ficará com o nome azul e aparecerá na nossa aba **`Issues`** bem acima do lado de **`Projects`**, onde poderemos acessar todas nossas tarefas aceitas. Ao ingressar em **`Issues`** teremos a lista de tarefas em desenvolvimento, a escolhermos uma tarefa a seguinte tela será exibida:
+
+![Tela Tutorial 4 - Detalhes de uma Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa4.png)
+
+
+
 
 
 
