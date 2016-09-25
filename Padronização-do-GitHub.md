@@ -47,7 +47,7 @@ Para aceitarmos uma tarefa, primeiro precisamos escolher uma tarefa que ainda n�
 
 ![Tela Tutorial 3 - Submenu](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa3.png)
 
-**Escolhemos então a opção **`Convert To Issue`**, para aceitar a tarefa, assim que selecionarmos essa opção a tarefa ficará com o nome azul e aparecerá na nossa aba **`Issues`** bem acima do lado de **`Projects`**, onde poderemos acessar todas nossas tarefas aceitas. Ao ingressar em **`Issues`** teremos a lista de tarefas em desenvolvimento, a escolhermos uma tarefa a seguinte tela será exibida:
+Escolhemos então a opção **`Convert To Issue`**, para aceitar a tarefa, assim que selecionarmos essa opção a tarefa ficará com o nome azul e aparecerá na nossa aba **`Issues`** bem acima do lado de **`Projects`**, onde poderemos acessar todas nossas tarefas aceitas. Ao ingressar em **`Issues`** teremos a lista de tarefas em desenvolvimento, a escolhermos uma tarefa a seguinte tela será exibida:
 
 ![Tela Tutorial 4 - Detalhes de uma Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa4.png)
 
