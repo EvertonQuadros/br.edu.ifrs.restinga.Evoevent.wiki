@@ -1,33 +1,33 @@
 ***
-## **Projeto Evoevent**
+## **`Projeto Evoevent`**
 * [**Sobre o projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki)
  
 ***
-## **Desenvolvimento**
+## **`Desenvolvimento`**
 * [**Estrutura do Projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padronizacao-de-nomes-do-projeto)
 
-### Regras de padronização
+### `Regras de padronização`
 * [**Regras básicas java**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-B%C3%A1sicas-Java)
 * [**Padrão de nomes do projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padronizacao-de-nomes-do-projeto)
 * [**Padronização do GitHub**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padroniza%C3%A7%C3%A3o-do-GitHub)
 * [**Documentação JAVADOC**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Documenta%C3%A7%C3%A3o-JAVADOC)
 
 ***
-## **Análise e Projeto**
+## **`Análise e Projeto`**
 * [**Product Backlog**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Product-Backlog)
 
-### Sprint Backlog
+### `Sprint Backlog`
 * [**Sprint 1**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Sprint-1)
 
-### Diagramas
+### `Diagramas`
 * [**Diagrama de Classe Conceitual**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Diagrama-de-Classe-Conceitual)
 
-#### Diagramas de Caso de Uso
+#### `Diagramas de Caso de Uso`
 * **Em breve**
 
-### Prototipação
+### `Prototipação`
 #### [Tela x](link)
 #### [Tela y](link)
 ***
-## **Controle de Versão**
+## **`Controle de Versão`**
 * [**Regras do versionamento**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-de-versionamento)
