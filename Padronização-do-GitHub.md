@@ -17,5 +17,18 @@ O título deve ser composto da data no formato `dd/mm/aa` ou `dd/mm/aaaa` e o ti
 ![Exemplo de mensagem](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github1.png)
 ***
 
+#### Como visualizar e atribuir tarefas
 
+Para organizarmos uma seção de tarefas de modo que cada um saiba no que o outro está trabalhando, utilizaremos um recurso do próprio `GitHub`. Para isso foi criado um projeto na aba `Projects`logo do lado da aba `Wiki`, nela teremos organizados projetos para cada `Sprint`e em cada uma teremos listadas todas as tarefas. 
 
+**Na imagem abaixo é possível visualizar todo fluxo que faremos para visualizar e atribuir as tarefas:**
+
+![Tela Tutorial 1 - Menu Projects](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa1.png)
+
+Ao clicarmos no link de **`Tarefas Sprint 1`** teremos acesso a todo o planejamento, e quem está fazendo o que e as tarefas que foram concluídas até o momento. Na próxima tela teremos o visual do projeto:
+
+![Tela Tutorial 2 - Planejamento da Sprint](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa2.png)
+
+Ao acessar essa tela teremos todo o visual do projeto, cada coluna equivale a uma funcionalidade que estaremos implementando na `Sprint`dentro de cada colunas teremos notas seguidas da letra T (Tarefa) e um número 01 em diante. No nosso projeto sempre trabalharemos primeiro nas funcionalidades mais da esquerda, ou seja, nesse exemplo vamos começar pela funcionalidade `RF002` e seguiremos a tarefas de cima para baixo, do T01 para baixo conforme finalizarmos as tarefas. 
+
+** Tarefas aceitas tem o nome em azul e um símbolo verde do lado do nome.
