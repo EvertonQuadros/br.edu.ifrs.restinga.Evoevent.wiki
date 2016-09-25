@@ -8,6 +8,7 @@
 |RF002|Cadastrar Usuário|Crítico||O sistema deve requisitar o cadastro de um novo usuário no sistema, permitindo que o usuário posso entrar com um perfil válido.|
 |RF003|Requisitar Promoção: Gerente de Eventos/Revisor de Trabalhos|Crítico||O sistema deve requisitar a promoção (novos privilégios) para um conta de usuário no sistema.|
 		
+***
 **MÓDULO 2:** Eventos
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
@@ -17,9 +18,10 @@
 |RF006|Listar Eventos|Crítico||O sistema deve listar todos os eventos para um usuário de acordo com o filtro escolhido (data, dono, tipo, área, subárea...).|
 |RF007|Detalhar Evento|Crítico||O sistema deve exibir os detalhes de um evento escolhido, como o número de participantes, áreas e subáreas, o tipo de evento, datas de inscrições e submissões, resumo do evento...).|
 |RF008|Adicionar Revisores|Crítico||O sistema deve requisitar uma conta de revisor, escolhida pelo gerente do evento ao evento.|
-|RF009|Listar Revisores|Importante||O sistema deve listar ao gerente de eventos todos os revisores, e de acordo com filtro (Disponíbilidade, nome, área/subárea de atuação, número de trabalhos revisados...).|
+|RF009|Listar Revisores|Importante||O sistema deve listar ao gerente de eventos todos os revisores, e de acordo com filtro (Disponibilidade, nome, área/subárea de atuação, número de trabalhos revisados...).|
 |RF010|Requisitar Cadastro de áreas e subáreas|Importante||O sistema deve requisitar o cadastro de uma nova área ou subárea informado pelo gerente de eventos ou revisor no sistema.|
-			
+	
+***		
 **MÓDULO 3:** Inscrições
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
@@ -28,7 +30,8 @@
 |RF012|Submeter Trabalho|Crítico||O sistema deve enviar uma submissão de trabalho para o gerente do evento dono.|
 |RF013|Editar Inscrição/Trabalho|Útil||O sistema deve requisitar alterações ao gerente de eventos em uma inscrição/trabalho dentro da data limite do evento realizada pelo usuário.|
 |RF014|Cancelar Inscrição/Trabalho|Útil||O sistema deve requisitar ao gerente de eventos o cancelamento de uma inscrição/trabalho enviado pelo usuário dentro da data limite.|
-			
+	
+***		
 **MÓDULO 4:** Revisão de Trabalho
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
@@ -39,7 +42,8 @@
 |RF018|Avaliar Submissão|Crítico||O sistema deve permitir o revisor avaliar um trabalho submetido e designado a esse revisor, permitindo edições, comentários, notas, etc...|
 |RF019|Remover Revisor|Crítico||O sistema deve remover um usuário (revisor) escolhido pelo gerente, o usuário afetado deve receber uma notificação.|
 |RF020|Requisitar Cancelamento de Designação do Revisor|Importante||O sistema deve requisitar pelo usuário designado a remoção como revisor ao gerente.|
-			
+	
+***		
 **MÓDULO 5:** Perfis
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
@@ -52,7 +56,8 @@
 |RF026|Responder Requisição/Mensagem|Crítico||O sistema deve enviar resposta de uma requisição ou mensagem preenchida pelo usuário, ao destinatário, no caso de um requisição a resposta na inclusão ou exclusão automática do objeto (motivo) em questão.|
 |RF027|Deletar Requisição/Mensagem|Útil||O sistema deve permitir a exclusão de uma requisição/mensagem pelo usuário. Obs: requisições excluídas sem resposta são automaticamente recusadas pelo usuário respondidas automaticamente com “Excluído pelo usuário”.|
 |RF028|Adicionar Contato|Útil||O sistema deve enviar uma requisição de contato (ligação) para outro usuário. A ligação só é efetivada se o outro usuário aceitar responder positivamente a requisição.|
-				
+
+***			
 **MÓDULO 6:** Notificações
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
@@ -61,7 +66,8 @@
 |RF030|Requisitar Perfil|Crítico||O sistema deve gerar ou encaminhar um formulário de requisição com informações (tipo, destinatário, data, hora e descrição) para o usuário destino. Esse tipo de formulário exige uma resposta.|
 |RF031|Notificar Evento|Crítico||O sistema deve notificar todos usuários inscritos em evento.|
 |RF032|Notificar Email|Crítico||O sistema deve notificar o email de um visitante referente ao cadastro de um perfil.|
-				
+
+***				
 **MÓDULO 7:** Administração
 
 |ID	|NOME	|IMPORTÂNCIA	|COMO DEMONSTRAR	|NOTAS |
@@ -76,4 +82,4 @@
 |RF040|Cancelar Evento|Útil||O sistema deve remover um evento escolhido pelo administrador ou requisitado por um usuário. Obs: a remoção de um evento gera uma notificação de evento.|
 
 ***
-**Fim do Product Backlog
+**Fim do Product Backlog**
