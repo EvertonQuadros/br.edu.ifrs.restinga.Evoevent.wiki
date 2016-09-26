@@ -74,7 +74,7 @@ Ao longo do projeto teremos inúmeras tarefas aceitas e concluídas, o que torna
 
 ![Tela Tutorial 6 - Busca Avançada da Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa7.png)
 
-Para realizarmos a busca precisamos clicar no cabeçalho **`Open`** para exibir somente as tarefas aceitas e **`Closed`** para exibir somente as tarefas concluídas, facilitando a navegação entre as tarefas.
+Para realizarmos a busca devemos escolher na aba `Author` o nosso perfil e depois clicar no cabeçalho **`Open`** para exibir somente as tarefas aceitas ou **`Closed`** para exibir somente as tarefas concluídas, facilitando a navegação entre as tarefas.
 
 ***
 
