@@ -54,6 +54,12 @@ Escolhemos então a opção **`Convert To Issue`**, para aceitar a tarefa, assim
 Essa tela é onde poderemos criar comentários sobre a tarefa, o que foi feito, quais dificuldades tivemos, ou alguma dúvida e também onde fecharemos a tarefa quando concluirmos. As partes relacionadas ao comentários foram circuladas em **`azul`**, é importante que ao concluirmos uma tarefa, coloquemos um comentário com a data e um frase que ajude a entender o que foi feito para validar essa tarefa em caso de exigências na coluna **`Como Demonstrar`** do nosso **`Product Backlog`**. Após a criação do comentário de finalização e termos concluído a tarefa, poderemos fechar a tarefa clicando no botão **`Close Issue`** circulado em **`vermelho`**, para sinalizar que a tarefa foi finalizada.
 ***
 
+#### Reabrindo uma Tarefa
+Durante o desenvolvimento pode ocorrer a situação que precisaremos reabrir uma tarefa, nesse caso por conta de um **`Bug`**, por **`Refatoração`** ou para **`Edição`** de uma funcionalidade, neste caso é possível reabrir uma tarefa concluída através do nome da tarefa, esse nome em azul é um `Link` que corresponde a tarefa na aba **`Issues`**.
+
+![Tela Tutorial 4 - Link da Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa5.png)
+
+
 
 
 
