@@ -1,2 +1,2 @@
-##`Index:` Diagramas dos Casos de Uso
+##`INDEX:` Diagramas dos Casos de Uso
 ***
