@@ -10,7 +10,7 @@ Todo `commit` possui um título e um corpo (descrição). O título deve ser obj
 * **edição** para alterações em estruturas de arquivos, como mudar uma parte uma classe ou adicionar novos métodos; 
 * **correção** para correção de bugs ou refatoração de código;
 
-O título deve ser composto da data no formato `dd/mm/aa` ou `dd/mm/aaaa` e o tipo do `commit` realizado. A descrição deve conter em detalhes o que o `commit` está realizando, ou alterando respectivamente e o que será afetado se for o caso.
+O título deve ser composto da data no formato **`dd/mm/aa`** ou **`dd/mm/aaaa`** e o tipo do `commit` realizado. A descrição deve conter em detalhes o que o `commit` está realizando, ou alterando respectivamente e o que será afetado se for o caso.
 
 **Exemplo de mensagem de `commit` correto:**
 ***
@@ -72,7 +72,7 @@ Ao longo do projeto teremos inúmeras tarefas aceitas e concluídas, o que torna
 
 ![Tela Tutorial 6 - Busca Avançada da Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa7.png)
 
-Para realizarmos a busca precisamos clicar no cabeçalho **`Open`** para exibir todas as tarefas aceitas e **`Closed`** para exibir somente as tarefas concluídas, facilitando a navegação entre as tarefas.
+Para realizarmos a busca precisamos clicar no cabeçalho **`Open`** para exibir somente as tarefas aceitas e **`Closed`** para exibir somente as tarefas concluídas, facilitando a navegação entre as tarefas.
 
 ***
 
