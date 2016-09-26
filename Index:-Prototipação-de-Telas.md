@@ -1,4 +1,4 @@
-## Index de imagens
+## `INDEX:` Prototipação de Telas
 ***
 Sessão de índice de imagens das telas prototipadas, essa seção oferece um link rápido entre as imagens das telas do projetos, e todas as telas prototipadas devem ser adicionadas na tabela para facilitar a navegação no projeto.
 
