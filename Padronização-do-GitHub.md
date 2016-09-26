@@ -52,6 +52,8 @@ Escolhemos então a opção **`Convert To Issue`**, para aceitar a tarefa, assim
 ![Tela Tutorial 4 - Detalhes de uma Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa4.png)
 
 Essa tela é onde poderemos criar comentários sobre a tarefa, o que foi feito, quais dificuldades tivemos, ou alguma dúvida e também onde fecharemos a tarefa quando concluirmos. As partes relacionadas ao comentários foram circuladas em **`azul`**, é importante que ao concluirmos uma tarefa, coloquemos um comentário com a data e um frase que ajude a entender o que foi feito para validar essa tarefa em caso de exigências na coluna **`Como Demonstrar`** do nosso **`Product Backlog`**. Após a criação do comentário de finalização e termos concluído a tarefa, poderemos fechar a tarefa clicando no botão **`Close Issue`** circulado em **`vermelho`**, para sinalizar que a tarefa foi finalizada.
+
+**ATENÇÃO: antes de concluir uma tarefa devemos deixar um comentário (`Círculo Azul Grande`) e clicar em `Comment` para adicionar uma descrição a conclusão e para que possamos ter um controle e registrar mais tarde.**
 ***
 
 #### Reabrindo uma Tarefa
@@ -63,7 +65,7 @@ Ao clicar nesse link seremos direcionados para a tarefa, porém desta vez o bot�
 
 ![Tela Tutorial 5 - Reabertura da Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa6.png)
 
-**ATENÇÃO: antes da reabertura de uma tarefa deixar um comentário (`Círculo Vermelho Grande`) e clicando em **`Comment`** para avisar o motivo da reabertura e para que possamos ter um controle e possamos registrar mais tarde.**
+**ATENÇÃO: antes da reabertura de uma tarefa deixar um comentário (`Círculo Vermelho Grande`) e clicar em `Comment` para avisar o motivo da reabertura e para que possamos ter um controle e registrar mais tarde.**
 
 ***
 #### Busca Avançada de Tarefas
