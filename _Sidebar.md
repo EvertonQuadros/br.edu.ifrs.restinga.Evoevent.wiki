@@ -23,10 +23,10 @@
 * [**Diagrama de Classe Conceitual**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Diagrama-de-Classe-Conceitual)
 
 ### `Diagramas de Caso de Uso`
-* [**Index dos Diagramas de Caso de Uso**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index-Diagramas-dos-Casos-de-Uso)
+* [**INDEX: Diagramas dos Casos de Uso**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index-Diagramas-dos-Casos-de-Uso)
 
 ### `Prototipação de Telas`
-* [**Index de imagens**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index)
+* [**INDEX: Prototipação de Telas**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index)
 
 ***
 ## **`Versionamento`**
