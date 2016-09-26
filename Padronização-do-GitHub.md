@@ -55,10 +55,29 @@ Essa tela é onde poderemos criar comentários sobre a tarefa, o que foi feito, 
 ***
 
 #### Reabrindo uma Tarefa
-Durante o desenvolvimento pode ocorrer a situação que precisaremos reabrir uma tarefa, nesse caso por conta de um **`Bug`**, por **`Refatoração`** ou para **`Edição`** de uma funcionalidade, neste caso é possível reabrir uma tarefa concluída através do nome da tarefa, esse nome em azul é um `Link` que corresponde a tarefa na aba **`Issues`**.
+Durante o desenvolvimento pode ocorrer a situação que precisaremos reabrir uma tarefa, nesse caso por conta de um **`Bug`**, por **`Refatoração`** ou para **`Edição`** de uma funcionalidade, neste caso é possível reabrir uma tarefa concluída através do nome da tarefa, esse nome em azul é um **`Link`** que corresponde a tarefa na aba **`Issues`**.
 
 ![Tela Tutorial 4 - Link da Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa5.png)
 
+Ao clicar nesse link seremos direcionados para a tarefa, porém desta vez o botão **`Close Issue`** será substituído por **`Reopen Issue`**, que será utilizado para tal operação, como mostrada abaixo: 
+
+![Tela Tutorial 5 - Reabertura da Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa6.png)
+
+**ATENÇÃO: antes da reabertura de uma tarefa deixar um comentário (`Círculo Vermelho Grande`) e clicando em **`Comment`** para avisar o motivo da reabertura e para que possamos ter um controle e possamos registrar mais tarde.**
+
+***
+#### Busca Avançada de Tarefas
+
+Ao longo do projeto teremos inúmeras tarefas aceitas e concluídas, o que torna a navegação das tarefas pelo **`Projects`** inviável, porém podemos visualizar todas as nossas tarefas através da aba **`Issues`** dessa forma podemos buscar rapidamente uma tarefa quando precisarmos fecha-las ou reabri-las, como na imagem abaixo:
+
+![Tela Tutorial 6 - Busca Avançada da Tarefa](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/tutorialtarefa7.png)
+
+Para realizarmos a busca precisamos clicar no cabeçalho **`Open`** para exibir todas as tarefas aceitas e **`Closed`** para exibir somente as tarefas concluídas, facilitando a navegação entre as tarefas.
+
+***
+
+
+ 
 
 
 
