@@ -16,7 +16,7 @@
 
 ***
 ## **`Análise e Projeto`**
-* [**Cronograma da Disciplina**](link)
+* [**Cronograma da Disciplina**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/An%C3%A1lise-e-Projeto:-Cronograma-da-Disciplina)
 * [**Product Backlog**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Product-Backlog)
 
 ### `Sprint Backlog`
