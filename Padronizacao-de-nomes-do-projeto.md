@@ -78,6 +78,6 @@ A definição dos nossos ´Beans´ serão especificada em dois partes, o **nome 
 |:-------------:|:------------------:|:---------------------------:|---------------|---------------|
 | `Crud`          | Operacao + nome da`classe`  |nome da `classe`               |OperacaoLivro  | Livro       |
 | `Auxiliar`      | nome da `classe` + `Bean`      |nome da `classe` + `Bean`        |LivroBean      | LivroBean   |
-| `Util`          | nome da `classe` + `Util`      |nome da `classe` maiúscula     |MatematicaUtil | MATEMATICA  |
+| `Util`          | nome da `classe` + `Util`      |N/A    |MatematicaUtil | N/A  |
 
 ***
