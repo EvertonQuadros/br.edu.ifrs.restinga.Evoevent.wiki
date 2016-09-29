@@ -15,6 +15,7 @@
 |U01|Escrever estória de usuário|||U – tarefa Padrão para as funcionalidades.|
 |U02|Modelar diagrama de caso de uso|||U – tarefa Padrão para as Us's.|
 |U03|Refinar diagrama de classes para a implementação da funcionalidade e adicionar métodos|||U – tarefa Padrão para as Us's.|
+|U04|Modelar diagrama de sequência das funcionalidades implementadas.|||U – tarefa Padrão para as Us's.|
 ***
 **RF002: Cadastrar Usuário**
 
