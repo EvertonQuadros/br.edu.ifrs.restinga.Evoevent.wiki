@@ -23,7 +23,7 @@ Utilizaremos o mesmo padrão para os `commits` da nossa ide, como podemos visual
 ![Padro NetBeans -> Github](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github2.png)
 ![Padro NetBeans -> Github2](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github3.png)
 
-**ATENÇÃO: O campo de autor e quem efetuou o `Commit` devem ser corretamente preenchidos utilizando o usuário correspondente do nosso `Github`.
+**ATENÇÃO: O campo de autor e quem efetuou o `Commit` devem ser corretamente preenchidos utilizando o usuário correspondente do nosso `Github`**.
 ***
 
 #### Como visualizar e atribuir tarefas
