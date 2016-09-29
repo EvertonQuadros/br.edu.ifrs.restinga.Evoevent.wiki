@@ -68,7 +68,7 @@ A definição dos nossos ´Beans´ serão especificada em dois partes, o **nome 
 * **Nome Escopo:** é o nome que definimos dentro da classe ´Bean´ através da notação **`@ManagedBean(name="")`**.
 * Definiremos 3 categorias de ´Beans´, esses ´Beans´ receberão nomes em um padrão e servirão para informar de que se trata nosso ´Bean´:
  * **`CRUD`:** autoexplicativo, esse Bean será específico para manipulação e realizará operações da nossa classe `CRUD`.
- * **Auxiliar**: são classes internas de um ´Bean´ e terão basicamente a função de ligar o nosso ´Bean´ a outras classes, esse tipo de `Bean` **não** realiza operações `CRUD`.
+ * **Auxiliar**: são classes internas de um ´Bean´ e terão basicamente a função de ligar o nosso ´Bean´ a outras classes e as telas do sistema normalmente com métodos próprios para tal, esse tipo de `Bean` **não** realiza operações `CRUD` e ficará localizada no pacote `View` de nosso projeto.
  * **Util**: são classes estáticas em sua maioria que realizam tarefas compartilhadas por todas as outras classes ou pelas que necessitarem da realização de tal tarefa, por exemplo, uma classe útil poderia ser uma classe para enviar `E-Mails` ou para realizar operações matemáticas.
 
 ***
