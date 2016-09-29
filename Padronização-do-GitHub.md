@@ -20,8 +20,8 @@ O título deve ser composto da data no formato **`dd/mm/aa`** ou **`dd/mm/aaaa`*
 #### Comentando os `Commits` no `NetBeans`
 
 Utilizaremos o mesmo padrão para os `commits` da nossa ide, como podemos visualizar nas imagens abaixo:
-
-
+![Padro NetBeans -> Github](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github2.png)
+![Padro NetBeans -> Github2](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github3.png)
 
 #### Como visualizar e atribuir tarefas
 
