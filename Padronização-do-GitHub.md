@@ -23,6 +23,9 @@ Utilizaremos o mesmo padrão para os `commits` da nossa ide, como podemos visual
 ![Padro NetBeans -> Github](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github2.png)
 ![Padro NetBeans -> Github2](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github3.png)
 
+**ATENÇÃO: O campo de autor e quem efetuou o `Commit` devem ser corretamente preenchidos utilizando o usuário correspondente do nosso `Github`.
+***
+
 #### Como visualizar e atribuir tarefas
 
 Para organizarmos uma seção de tarefas de modo que cada um saiba no que o outro está trabalhando, utilizaremos um recurso do próprio `GitHub`. Para isso foi criado um projeto na aba `Projects`logo do lado da aba `Wiki`, nela teremos organizados projetos para cada `Sprint`e em cada uma teremos listadas todas as tarefas. 
