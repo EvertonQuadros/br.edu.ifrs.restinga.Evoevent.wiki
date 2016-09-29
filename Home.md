@@ -11,7 +11,7 @@ O projeto abrange duas disciplinas do curso de análise e desenvolvimento de sis
 * **`Liguagem Java Web`**
 * **`Netbeans IDE 8.1+`**
 * **`Java Server Faces (JSF)`**
-* **`Java facelets`**
+* **`Java Facelets`**
 * **`Hibernate`**
 * **`Maven`**
 * **`CSS`**
