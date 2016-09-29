@@ -18,6 +18,7 @@ O projeto abrange duas disciplinas do curso de análise e desenvolvimento de sis
 * **`JavaScript`**
 * **`PrimeFaces`**
 * **`GitHub`**
+* **`Scrumm`**
 
 ***
 ### **Equipe de desenvolvimento:**
