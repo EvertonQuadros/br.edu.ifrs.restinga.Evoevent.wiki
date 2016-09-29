@@ -1,6 +1,6 @@
 ##Sprint 1
 ###Sprint Backlog
-**Atualizado em 25/09/2016**
+**Atualizado em 29/09/2016**
 
 |**Informações:**|
 |:-------------:|
