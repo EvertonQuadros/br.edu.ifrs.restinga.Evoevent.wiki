@@ -17,6 +17,12 @@ O título deve ser composto da data no formato **`dd/mm/aa`** ou **`dd/mm/aaaa`*
 ![Exemplo de mensagem](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/github1.png)
 ***
 
+#### Comentando os `Commits` no `NetBeans`
+
+Utilizaremos o mesmo padrão para os `commits` da nossa ide, como podemos visualizar nas imagens abaixo:
+
+
+
 #### Como visualizar e atribuir tarefas
 
 Para organizarmos uma seção de tarefas de modo que cada um saiba no que o outro está trabalhando, utilizaremos um recurso do próprio `GitHub`. Para isso foi criado um projeto na aba `Projects`logo do lado da aba `Wiki`, nela teremos organizados projetos para cada `Sprint`e em cada uma teremos listadas todas as tarefas. 
