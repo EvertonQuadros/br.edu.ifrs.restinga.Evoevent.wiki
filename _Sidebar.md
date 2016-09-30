@@ -2,15 +2,15 @@
 ***
 ***
 ## **`Projeto Evoevent`**
-* [**Sobre o projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki)
+* [**Sobre o Projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki)
  
 ***
 ## **`Desenvolvimento`**
 * [**Estrutura do Projeto**](link)
 
 ### `Regras de padronização`
-* [**Regras básicas java**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-B%C3%A1sicas-Java)
-* [**Padrão de nomes do projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padronizacao-de-nomes-do-projeto)
+* [**Regras Básicas Java**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Regras-B%C3%A1sicas-Java)
+* [**Padrão de Nomes do Projeto**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padronizacao-de-nomes-do-projeto)
 * [**Padronização do GitHub**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Padroniza%C3%A7%C3%A3o-do-GitHub)
 * [**Usando Git no Netbeans**](https://netbeans.org/kb/docs/ide/git_pt_BR.html)
 * [**Documentação JAVADOC**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Documenta%C3%A7%C3%A3o-JAVADOC)
