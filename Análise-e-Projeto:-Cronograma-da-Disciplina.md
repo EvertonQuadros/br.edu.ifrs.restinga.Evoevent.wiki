@@ -1,6 +1,6 @@
 ## Cronograma da Disciplina
 ***
-#### Atualizado em 26/09/2016
+**`Atualizado em 26/09/2016`**
 ***
 |Data|Agendamento|
 |:---|:---------:|
