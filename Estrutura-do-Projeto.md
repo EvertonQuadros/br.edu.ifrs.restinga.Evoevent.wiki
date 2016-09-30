@@ -31,7 +31,9 @@ Abaixo teremos a visão geral do projeto apresentado no `NetBeans`:
 |**`src`**|`Arquivos de configuração do Hibernate`|Este pacote deve especificamente armazenar os arquivos relacionados a configurações do `Hibernate` ou do próprio `Hibernate`.|
 
 ***
-###Arquivos do Projeto
+#### Arquivos do Projeto
+|**Pacote/Pasta**|**O Que Guardar**|**Descrição**|
+|:--------------:|:-----------------|:-----------:|
 |**`Raiz`**|`Arquivos de configuração do projeto, do compilador e `**`Maven`**|Este pacote guarda arquivos de configuração preenchidos pelo compilador da `IDE` e também é onde colocaremos nossas configurações de pacote do `Maven`.|
 
 ***
