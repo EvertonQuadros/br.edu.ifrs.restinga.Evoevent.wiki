@@ -27,3 +27,5 @@ Diagramas dos casos de uso implementados na primeira Sprint.
 |[**`RF001`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc3.png)|Efetuar Autenticação|Ação realizado pelo **`Usuário`** para efetuar autenticação no sistema.|
 |[**`RF021`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Visualizar Perfil|Ação do **`Usuário`** para visualizar seu perfil no sistema.|
 |[**`RF037`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Adicionar Cadastro/Promoção|Ação realizada pelo **`Administrador`** para adicionar cadastros (novo perfil) e promoções (promover perfil).|
+
+***
