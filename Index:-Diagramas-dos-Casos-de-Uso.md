@@ -22,8 +22,8 @@ Diagramas dos casos de uso implementados na primeira Sprint.
 
 |**Link**|**Nome**|Descrição|
 |:------:|:------:|:-------:|
-|[**`RF002:Cadastrar Usuário`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc1.png)|Interação do Visitante|**Todas** as ações realizadas pelo **`Visitante`** no sistema.|
-|[**`RF032:Notificar Email`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc2.png)|Interação do Usuário|**Todas** as ações realizadas pelo **`Usuário Autenticado`** no sistema.|
-|[**`RF001:Efetuar Autenticação`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc3.png)|Interação do Gerente|**Todas** as ações realizadas pelo **`Gerente de Eventos`** no sistema.|
-|[**`RF021:Visualizar Perfil`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Interação do Revisor|**Todas** as ações realizadas pelo **`Revisor de Trabalhos`** no sistema.|
-|[**`RF037:Adicionar Cadastro/Promoção`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Interação do Revisor|**Todas** as ações realizadas pelo **`Revisor de Trabalhos`** no sistema.|
+|[**`RF002`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc1.png)|Cadastrar Usuário|Ação realizada pelo **`Visitante`** para efetuar cadastro no sistema.|
+|[**`RF032`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc2.png)|Notificar Email|Notificação de email realizado pelo **`Sistema`**.|
+|[**`RF001`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc3.png)|Efetuar Autenticação|Ação realizado pelo **`Usuário`** para efetuar autenticação no sistema.|
+|[**`RF021`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Visualizar Perfil|Ação do **`Usuário`** para visualizar seu perfil no sistema.|
+|[**`RF037`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Adicionar Cadastro/Promoção|Ação realizada pelo **`Administrador`** para adicionar cadastros (novo perfil) e promoções (promover perfil).|
