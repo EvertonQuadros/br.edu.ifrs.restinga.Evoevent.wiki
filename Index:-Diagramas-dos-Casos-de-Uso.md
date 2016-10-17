@@ -26,4 +26,3 @@ Diagramas dos casos de uso implementados na primeira Sprint.
 |[**`Interação 2`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc2.png)|Interação do Usuário|**Todas** as ações realizadas pelo **`Usuário Autenticado`** no sistema.|
 |[**`Interação 3`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc3.png)|Interação do Gerente|**Todas** as ações realizadas pelo **`Gerente de Eventos`** no sistema.|
 |[**`Interação 4`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Interação do Revisor|**Todas** as ações realizadas pelo **`Revisor de Trabalhos`** no sistema.|
-|[**`Interação 5`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki
