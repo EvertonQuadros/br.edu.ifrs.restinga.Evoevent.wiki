@@ -13,4 +13,4 @@
 ***
 |**Versão 3 (atualizado em 16/10/2016)**|
 |:--------------------------:|
-|![DiagramaClasse](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/DiagramaClasse2.png)|
+|![DiagramaClasse](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramav2.jpg)|
