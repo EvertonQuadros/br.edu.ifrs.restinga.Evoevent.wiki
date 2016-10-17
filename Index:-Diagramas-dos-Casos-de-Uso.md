@@ -22,10 +22,10 @@ Diagramas dos casos de uso implementados na primeira Sprint.
 
 |**Link**|**Nome**|Descrição|
 |:------:|:------:|:-------:|
-|[**`RF002`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc1.png)|Cadastrar Usuário|Ação realizada pelo **`Visitante`** para efetuar cadastro no sistema.|
-|[**`RF032`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc2.png)|Notificar Email|Notificação de email realizado pelo **`Sistema`**.|
-|[**`RF001`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc3.png)|Efetuar Autenticação|Ação realizado pelo **`Usuário`** para efetuar autenticação no sistema.|
-|[**`RF021`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Visualizar Perfil|Ação do **`Usuário`** para visualizar seu perfil no sistema.|
-|[**`RF037`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc4.png)|Adicionar Cadastro/Promoção|Ação realizada pelo **`Administrador`** para adicionar cadastros (novo perfil) e promoções (promover perfil).|
+|[**`RF002`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc7.png)|Cadastrar Usuário|Ação realizada pelo **`Visitante`** para efetuar cadastro no sistema.|
+|[**`RF032`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc8.png)|Notificar Email|Notificação de email realizado pelo **`Sistema`**.|
+|[**`RF001`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc9.png)|Efetuar Autenticação|Ação realizado pelo **`Usuário`** para efetuar autenticação no sistema.|
+|[**`RF021`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc10.png)|Visualizar Perfil|Ação do **`Usuário`** para visualizar seu perfil no sistema.|
+|[**`RF037`**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/diagramauc11.png)|Adicionar Cadastro/Promoção|Ação realizada pelo **`Administrador`** para adicionar cadastros (novo perfil) e promoções (promover perfil).|
 
 ***
