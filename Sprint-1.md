@@ -3,7 +3,7 @@
 **Atualizado em 29/09/2016**
 
 |**Informações:**|
-|:-------------:|
+|:-------------:| 
 |Planejamento da iteração (`Sprint`), como apresentado abaixo, com a data limite **10/10/2016**.|
 ***
 **Tarefas adicionais e entregáveis da `Sprint`**
@@ -21,7 +21,7 @@
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Modelar as classes do banco de dados|||
+|T01|Modelar as classes do banco de dados|[`Éverton`](https://github.com/EvertonQuadros)||
 |T02|Desenvolver primeiras classes de modelo e ligação do projeto com `Hibernate`|||
 |T03|Desenvolver `JSF` da tela inicial (home)|||
 |T04|Integrar template ao `JSF` da tela inicial|||
@@ -84,5 +84,5 @@
 |T08|Realizar testes para validar a implementação da `US`||||
 
 ***
-***
+***    
 **Fim do Sprint Backlog.**
