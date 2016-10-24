@@ -10,7 +10,7 @@
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|P01|Preparar ambiente de desenvolvimento (`GitHub`, `IDE` e outras ferramentas)|||P - Tarefa Padrão do Projeto na `Sprint`|
+|P01|Preparar ambiente de desenvolvimento (`GitHub`, `IDE` e outras ferramentas)|[**`Éverton`**](https://github.com/EvertonQuadros)||P - Tarefa Padrão do Projeto na `Sprint`|
 |P02|Definir padrões (`Templates`, `Estilos`, `FrameWorks`...)|[**`Éverton`**](https://github.com/EvertonQuadros)||P - Tarefa Padrão do Projeto na `Sprint`|
 |U01|Escrever estória de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as funcionalidades.|
 |U02|Modelar diagrama de caso de uso|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as Us's.|
@@ -45,15 +45,15 @@
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Desenvolver `JSF` da tela inicial (`Home`) do usuário||||
-|T02|Implementar tela (caixa de diálogo) na `Home` para autenticar usuário||||
-|T03|Criar formulário de autenticação tela de autenticação||||
-|T04|Criar `Template` padrão para a tela de autenticação||||
-|T05|Aplicar `template` padrão a tela de autenticação||||
-|T06|Implementar validações na tela de autenticação em `JavaScript`||||
-|T07|Adicionar/implementar operação de busca de cadastro para realizar autenticação||||
-|T08|Tratar variáveis de sessão para guardar usuário autenticado no sistema||||
-|T09|Realizar testes para validar a implementação da `US`||||
+|T01|Desenvolver `JSF` da tela inicial (`Home`) do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T02|Implementar tela (caixa de diálogo) na `Home` para autenticar usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T03|Criar formulário de autenticação tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T04|Criar `Template` padrão para a tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T05|Aplicar `template` padrão a tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T06|Implementar validações na tela de autenticação em `JavaScript`|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T07|Adicionar/implementar operação de busca de cadastro para realizar autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T08|Tratar variáveis de sessão para guardar usuário autenticado no sistema|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T09|Realizar testes para validar a implementação da `US`|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 
 
 ***
@@ -61,12 +61,12 @@
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Implementar `JSF` da tela de perfil do usuário||||
-|T02|Criar `Template` padrão para tela de perfis de usuário||||
-|T03|Aplicar `Template` padrão a tela de perfil de usuário||||
-|T04|Adicionar/implementar operação de busca de cadastro por dados de sessão||||
-|T05|Preencher perfil do usuário com os dados da busca||||
-|T06|Realizar testes para validar a implementação da `US`||||
+|T01|Implementar `JSF` da tela de perfil do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T02|Criar `Template` padrão para tela de perfis de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T03|Aplicar `Template` padrão a tela de perfil de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T04|Adicionar/implementar operação de busca de cadastro por dados de sessão|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T05|Preencher perfil do usuário com os dados da busca|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T06|Realizar testes para validar a implementação da `US`|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 
 
 ***
@@ -74,14 +74,14 @@
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Implementar `JSF` da tela de opções avançadas||||
-|T02|Aplicar `Template` padrão da tela de opções avançadas||||
-|T03|Listar todos cadastros aguardando avaliação do administrador
-|T04|Adicionar/implementar operação de busca de cadastros aguardando avaliação||||
-|T05|Adicionar/implementar operação alteração de cadastro (aceito)||||
-|T06|Adicionar/implementar operação para remoção de cadastro (recusado)||||
-|T07|integrar notificação via `E-Mail` para endereço de e-mail do cadastro||||
-|T08|Realizar testes para validar a implementação da `US`||||
+|T01|Implementar `JSF` da tela de opções avançadas|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T02|Aplicar `Template` padrão da tela de opções avançadas|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T03|Listar todos cadastros aguardando avaliação do administrador|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T04|Adicionar/implementar operação de busca de cadastros aguardando avaliação|[**`Éverton`**](https://github.com/EvertonQuadros)|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T05|Adicionar/implementar operação alteração de cadastro (aceito)|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T06|Adicionar/implementar operação para remoção de cadastro (recusado)|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T07|integrar notificação via `E-Mail` para endereço de e-mail do cadastro|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T08|Realizar testes para validar a implementação da `US`|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 
 ***
 ***    
