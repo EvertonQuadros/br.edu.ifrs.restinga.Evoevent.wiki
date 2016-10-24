@@ -30,7 +30,7 @@
 * [**INDEX:<br>Diagramas dos Casos de Uso**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index:-Diagramas-dos-Casos-de-Uso)
 
 ### `Diagramas de Sequência`
-* [**INDEX:<br>Diagramas de Sequência**]()
+* [**INDEX:<br>Diagramas de Sequência**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index-Diagramas-de-Sequ%C3%AAncia)
 
 ### `Detalhamento dos Casos de Uso`
 * [**Detalhamento:<br> Sprint 1**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Detalhamento-dos-Casos-de-Uso)
