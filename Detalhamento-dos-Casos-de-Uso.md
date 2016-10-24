@@ -1,4 +1,7 @@
 ## `Sprint 1`
+
+**O detalhamento dos casos de uso implementados na primeira iteração "Sprint" estão disponíveis em imagem nesta seção e para melhor visualização podem ser encontradas dentro do projeto**.
+
 ***
 ### `RF001` (Efetuar Autenticação)
 ![Detalhamento RF001](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/blob/master/ImagensWiki/detal_001.png)
