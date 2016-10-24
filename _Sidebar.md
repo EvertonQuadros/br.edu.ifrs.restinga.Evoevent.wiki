@@ -29,6 +29,9 @@
 ### `Diagramas de Caso de Uso`
 * [**INDEX:<br>Diagramas dos Casos de Uso**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index:-Diagramas-dos-Casos-de-Uso)
 
+### `Detalhamento dos Casos de Uso`
+* [**Detalhamento:<br> Sprint 1**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Detalhamento-dos-Casos-de-Uso)
+
 ### `Prototipação de Telas`
 * [**INDEX:<br>Prototipação de Telas**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Index:-Prototipa%C3%A7%C3%A3o-de-Telas)
 
