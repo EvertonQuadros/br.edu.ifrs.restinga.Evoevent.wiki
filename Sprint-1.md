@@ -77,7 +77,7 @@
 |T01|Implementar `JSF` da tela de opções avançadas|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T02|Aplicar `Template` padrão da tela de opções avançadas|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T03|Listar todos cadastros aguardando avaliação do administrador|[**`Éverton`**](https://github.com/EvertonQuadros)||
-|T04|Adicionar/implementar operação de busca de cadastros aguardando avaliação|[**`Éverton`**](https://github.com/EvertonQuadros)|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T04|Adicionar/implementar operação de busca de cadastros aguardando avaliação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T05|Adicionar/implementar operação alteração de cadastro (aceito)|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T06|Adicionar/implementar operação para remoção de cadastro (recusado)|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T07|integrar notificação via `E-Mail` para endereço de e-mail do cadastro|[**`Éverton`**](https://github.com/EvertonQuadros)|||
