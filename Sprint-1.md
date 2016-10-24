@@ -26,7 +26,7 @@
 |T03|Desenvolver `JSF` da tela inicial (home)|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
 |T04|Integrar template ao `JSF` da tela inicial|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
 |T05|Desenvolver formulário padrão com os dados para cadastro do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
-|T06|Realizar validações nos campos do formulário em `JavaScript`|[**`Carlos Conceição`**](https://github.com/carlos79)||
+|T06|Realizar validações nos campos do formulário em `JavaScript`|[**`Carlos Conceição`**](https://github.com/carlos79)|`PENDENTE`|
 |T07|Adicionar/implementar operação de cadastro de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**10/10/2016**|
 |T08|Integrar formulário ao banco de dados|[**`Éverton`**](https://github.com/EvertonQuadros)|**10/10/2016**|
 |T09|Realizar testes para validar a implementação da US|[**`Éverton`**](https://github.com/EvertonQuadros)|**12/10/2016**|
