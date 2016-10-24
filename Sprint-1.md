@@ -11,34 +11,34 @@
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
 |P01|Preparar ambiente de desenvolvimento (`GitHub`, `IDE` e outras ferramentas)|||P - Tarefa Padrão do Projeto na `Sprint`|
-|P02|Definir padrões (`Templates`, `Estilos`, `FrameWorks`...)|||P - Tarefa Padrão do Projeto na `Sprint`|
-|U01|Escrever estória de usuário|||U – tarefa Padrão para as funcionalidades.|
-|U02|Modelar diagrama de caso de uso|||U – tarefa Padrão para as Us's.|
-|U03|Refinar diagrama de classes para a implementação da funcionalidade e adicionar métodos|||U – tarefa Padrão para as Us's.|
-|U04|Modelar diagrama de sequência das funcionalidades implementadas.|||U – tarefa Padrão para as Us's.|
+|P02|Definir padrões (`Templates`, `Estilos`, `FrameWorks`...)|[**`Éverton`**](https://github.com/EvertonQuadros)||P - Tarefa Padrão do Projeto na `Sprint`|
+|U01|Escrever estória de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as funcionalidades.|
+|U02|Modelar diagrama de caso de uso|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as Us's.|
+|U03|Refinar diagrama de classes para a implementação da funcionalidade e adicionar métodos|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as Us's.|
+|U04|Modelar diagrama de sequência das funcionalidades implementadas.|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as Us's.|
 ***
 **RF002: Cadastrar Usuário**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Modelar as classes do banco de dados|[`Éverton`](https://github.com/EvertonQuadros)||
-|T02|Desenvolver primeiras classes de modelo e ligação do projeto com `Hibernate`|||
-|T03|Desenvolver `JSF` da tela inicial (home)|||
-|T04|Integrar template ao `JSF` da tela inicial|||
-|T05|Desenvolver formulário padrão com os dados para cadastro do usuário|||
-|T06|Realizar validações nos campos do formulário em `JavaScript`|||
-|T07|Adicionar/implementar operação de cadastro de usuário|||
-|T08|Integrar formulário ao banco de dados|||
-|T09|Realizar testes para validar a implementação da US|||
+|T01|Modelar as classes do banco de dados|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T02|Desenvolver primeiras classes de modelo e ligação do projeto com `Hibernate`|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T03|Desenvolver `JSF` da tela inicial (home)|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T04|Integrar template ao `JSF` da tela inicial|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T05|Desenvolver formulário padrão com os dados para cadastro do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T06|Realizar validações nos campos do formulário em `JavaScript`|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T07|Adicionar/implementar operação de cadastro de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T08|Integrar formulário ao banco de dados|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T09|Realizar testes para validar a implementação da US|[**`Éverton`**](https://github.com/EvertonQuadros)||
 
 ***
 **RF032: Notificar E-Mail**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Implementar módulo de notificação por `E-Mail`||||
-|T02|realizar validações referentes ao envio de `E-Mail` (verificar validade dos dados)||||
-|T03|Realizar testes para validar a implementação da US||||
+|T01|Implementar módulo de notificação por `E-Mail`|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T02|realizar validações referentes ao envio de `E-Mail` (verificar validade dos dados)|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T03|Realizar testes para validar a implementação da US|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 
 ***
 **RF001: Efetuar Autenticação**
