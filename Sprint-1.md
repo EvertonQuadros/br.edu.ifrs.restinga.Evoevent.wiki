@@ -12,10 +12,10 @@
 |:-:|:-----|:----------:|:-------------:|:---------:|
 |P01|Preparar ambiente de desenvolvimento (`GitHub`, `IDE` e outras ferramentas)|[**`Éverton`**](https://github.com/EvertonQuadros)|**29/09/2016**|P - Tarefa Padrão do Projeto na `Sprint`|
 |P02|Definir padrões (`Templates`, `Estilos`, `FrameWorks`...)|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/09/2016**|P - Tarefa Padrão do Projeto na `Sprint`|
-|U01|Escrever estória de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as funcionalidades.|
-|U02|Modelar diagrama de caso de uso|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as Us's.|
-|U03|Refinar diagrama de classes para a implementação da funcionalidade e adicionar métodos|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as Us's.|
-|U04|Modelar diagrama de sequência das funcionalidades implementadas.|[**`Éverton`**](https://github.com/EvertonQuadros)||U – tarefa Padrão para as Us's.|
+|U01|Escrever estória de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**21/10/2016**|U – tarefa Padrão para as funcionalidades.|
+|U02|Modelar diagrama de caso de uso|[**`Éverton`**](https://github.com/EvertonQuadros)|**18/10/2016**|U – tarefa Padrão para as Us's.|
+|U03|Refinar diagrama de classes para a implementação da funcionalidade e adicionar métodos|[**`Éverton`**](https://github.com/EvertonQuadros)|**16/10/2016**|U – tarefa Padrão para as Us's.|
+|U04|Modelar diagrama de sequência das funcionalidades implementadas.|[**`Éverton`**](https://github.com/EvertonQuadros)|**22/10/2016**|U – tarefa Padrão para as Us's.|
 ***
 **RF002: Cadastrar Usuário**
 
