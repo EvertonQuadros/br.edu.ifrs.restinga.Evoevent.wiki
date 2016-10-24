@@ -23,7 +23,7 @@
 ### `Sprint Backlog`
 * [**Sprint 1**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Sprint-1)
 
-### `Diagramas`
+## `Diagramas`
 * [**Diagrama de Classe Conceitual**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Diagrama-de-Classe-Conceitual)
 
 ### `Diagramas de Caso de Uso`
