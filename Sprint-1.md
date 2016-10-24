@@ -26,7 +26,7 @@
 |T03|Desenvolver `JSF` da tela inicial (home)|[**`Éverton`**](https://github.com/EvertonQuadros)||
 |T04|Integrar template ao `JSF` da tela inicial|[**`Éverton`**](https://github.com/EvertonQuadros)||
 |T05|Desenvolver formulário padrão com os dados para cadastro do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)||
-|T06|Realizar validações nos campos do formulário em `JavaScript`|[**`Éverton`**](https://github.com/EvertonQuadros)||
+|T06|Realizar validações nos campos do formulário em `JavaScript`|[**`Carlos Conceição`**](https://github.com/carlos79)||
 |T07|Adicionar/implementar operação de cadastro de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)||
 |T08|Integrar formulário ao banco de dados|[**`Éverton`**](https://github.com/EvertonQuadros)||
 |T09|Realizar testes para validar a implementação da US|[**`Éverton`**](https://github.com/EvertonQuadros)||
@@ -50,7 +50,7 @@
 |T03|Criar formulário de autenticação tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T04|Criar `Template` padrão para a tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T05|Aplicar `template` padrão a tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
-|T06|Implementar validações na tela de autenticação em `JavaScript`|[**`Éverton`**](https://github.com/EvertonQuadros)|||
+|T06|Implementar validações na tela de autenticação em `JavaScript`|[**`Carlos Conceição`**](https://github.com/carlos79)|||
 |T07|Adicionar/implementar operação de busca de cadastro para realizar autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T08|Tratar variáveis de sessão para guardar usuário autenticado no sistema|[**`Éverton`**](https://github.com/EvertonQuadros)|||
 |T09|Realizar testes para validar a implementação da `US`|[**`Éverton`**](https://github.com/EvertonQuadros)|||
