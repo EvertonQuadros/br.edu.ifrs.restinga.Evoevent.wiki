@@ -15,20 +15,10 @@
 |Para integrantes que estão fazendo **sozinhos** o **mínimo a ser desenvolvido são duas funcionalidades** completas do `product backlog`.|
 |Para grupos com **2 pessoas** o **mínimo a ser desenvolvido é três funcionalidades completas** do `product backlog`.|
 |Para grupos com **3 pessoas** o **mínimo a ser desenvolvido são quatro funcionalidades completas** do `product backlog`.|
-|Observação: Vocês devem conversar com o professor de programação para escolher as funcionalidades pois é ele que sabe o que vocês já tem condições de implementar. Caso o número de funcionalidades seja menor que o mínimo indicado acima o grupo deverá ter aprovação do professor de programação. Desta forma, vocês podem implementar menos. Esta observação é incluída pois algumas funcionalidades são muito simples e algumas são muito complexas. Este acordo deverá ser realizado com o professor de programação.
-- Quando tiverem decidido quais são as funcionalidades a serem desenvolvidas vocês devem 
-fazer uma lista de tarefas para completar estas funcionalidades como fizeram na sprint 
-passada. Lembrem-se que as funcionalidades já devem possuir CSS aplicado, ou seja, não 
-deve ser apenas um HTML. Já deve também possuir validação mínima nos campos. Por 
-exemplo, o campo data de nascimento não deve aceitar datas futuras. Já faça a previsão no 
-planejamento que vai implementar validações.
-- Faça uma relação destas tarefas (que devem incluir tarefas de modelagem (escrever casos de uso 
-para as funcionalidades que serão implementadas , atualização do diagrama de classes com 
-métodos, classes de entidade, controles e fronteiras – atualizar somente as classes que estão 
-relacionadas com as funcionalidades implementadas nesta sprint, criação dos diagramas de 
-sequência para as funcionalidades implementadas, 1 diagrama de componente e 1 de implantação  
-(diagramas que ainda serão vistos em aula)
-)
+|**`Observação`:** Vocês devem conversar com o professor de programação para escolher as funcionalidades pois é ele que sabe o que vocês já tem condições de implementar. Caso o número de funcionalidades seja menor que o mínimo indicado acima o grupo deverá ter aprovação do professor de programação. Desta forma, vocês podem implementar menos. Esta observação é incluída pois algumas funcionalidades são muito simples e algumas são muito complexas. Este acordo deverá ser realizado com o professor de programação.
+|Quando tiverem decidido quais são as funcionalidades a serem desenvolvidas vocês devem fazer uma lista de tarefas para completar estas funcionalidades como fizeram na `sprint` passada. Lembrem-se que **as funcionalidades já devem possuir CSS aplicado**, ou seja, **não deve ser apenas um HTML**. **Já deve também possuir validação mínima nos campos**. Por exemplo, o campo data de nascimento não deve aceitar datas futuras. Já faça a previsão no planejamento que vai implementar validações.|
+|**Faça uma relação destas tarefas** (que devem incluir tarefas de modelagem (**`escrever casos de uso para as funcionalidades que serão implementadas`** , **`atualização do diagrama de classes com métodos, classes de entidade, controles e fronteiras`** – atualizar somente as classes que estão relacionadas com as funcionalidades implementadas nesta `Sprint`, **`criação dos diagramas de sequência`** para as funcionalidades implementadas, **`1 diagrama de componente`** e **`1 de implantação`** **(diagramas que ainda serão vistos em aula)**|
+
  (VER ENTREGÁVEIS NO FINAL DESTE 
 DOCUMENTO
 ), implementação e testes – neste momento testes exploratórios, ou seja, aqueles 
