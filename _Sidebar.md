@@ -46,6 +46,6 @@
 ***
 ## **`Documentos Úteis`**
 * [**Planejamento Iteração I**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Planejamento-Itera%C3%A7%C3%A3o-I)
-* [**Planejamento Iteração II**]()
+* [**Planejamento Iteração II**](https://github.com/EvertonQuadros/br.edu.ifrs.restinga.Evoevent/wiki/Planejamento-Itera%C3%A7%C3%A3o-II)
 
 ***
