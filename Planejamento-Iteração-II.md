@@ -1,12 +1,13 @@
 ##Planejamento Iteração II
 
-|Instruções Aula 25/10|
+###Instruções Aula 25/10
+
+**LEIA TODO DOCUMENTO COM ATENÇÃO**
+
+|<h3>`Instruções Planejamento`</h3>|
 |:-------------------:|
-LEIA TODO DOCUMENTO COM ATENÇÃO
-Instruções Planejamento 
-sprint 
-2 (ALTERAÇÃO DE DATAS E NÚMEROS DE SPRINTS DO 
-TRABALHO ORIGINAL)
+|<h3>**Sprint 2**</h3>| 
+|**(ALTERAÇÃO DE `DATAS` E `NÚMEROS` DE SPRINTS DO TRABALHO ORIGINAL)**|
 - Vocês devem realizar/revisar o planejamento da sprint 2 de desenvolvimento de acordo com as 
 instruções contidas neste documento.
 Selecione a partir do product backlog quais funcionalidades serão desenvolvidas nesta sprint. Leve as 
