@@ -11,20 +11,11 @@
 |Vocês devem **realizar/revisar o planejamento da sprint 2** de desenvolvimento de acordo com as instruções contidas neste documento.|
 |Selecione a partir do `product backlog` quais funcionalidades serão desenvolvidas nesta sprint.| 
 |**Leve as seguintes considerações durante o planejamento:**|
-|* Converse bastante com os integrantes do seu grupo para verificar quantas funcionalidades vocês conseguem entregar. Procurem pensar em quais tarefas vão ter que realizar para fazer o desenvolvimento das funcionalidades. Vá anotando estas tarefas pois elas farão parte do seu planejamento.|
-- Para integrantes que estão fazendo sozinhos o mínimo a ser desenvolvido é duas 
-funcionalides completas do product backlog.
-- Para grupos com 2 pessoas o mínimo a ser desenvolvido é três funcionalides completas do 
-product backlog.
-- Para grupos com 3 pessoas o mínimo a ser desenvolvido é quatro funcionalidades completas 
-do product backlog.
-Observação
-: Vocês devem conversar com o professor de programação para escolher as 
-funcionalidades pois é ele que sabe o que vocês já tem condições de implementar. Caso o 
-número de funcionalidades seja menor que o mínimo indicado acima o grupo deverá ter 
-aprovação do professor de programação. Desta forma, vocês podem implementar menos. Esta
-observação é incluída pois algumas funcionalidades são muito simples e algumas são muito 
-complexas. Este acordo deverá ser realizado com o professor de programação.
+|Converse bastante com os integrantes do seu grupo para verificar quantas funcionalidades vocês conseguem entregar. Procurem pensar em quais tarefas vão ter que realizar para fazer o desenvolvimento das funcionalidades. Vá anotando estas tarefas pois elas farão parte do seu planejamento.|
+|Para integrantes que estão fazendo **sozinhos** o **mínimo a ser desenvolvido são duas funcionalidades** completas do `product backlog`.|
+|Para grupos com **2 pessoas** o **mínimo a ser desenvolvido é três funcionalidades completas** do `product backlog`.|
+|Para grupos com **3 pessoas** o **mínimo a ser desenvolvido são quatro funcionalidades completas** do `product backlog`.|
+|Observação: Vocês devem conversar com o professor de programação para escolher as funcionalidades pois é ele que sabe o que vocês já tem condições de implementar. Caso o número de funcionalidades seja menor que o mínimo indicado acima o grupo deverá ter aprovação do professor de programação. Desta forma, vocês podem implementar menos. Esta observação é incluída pois algumas funcionalidades são muito simples e algumas são muito complexas. Este acordo deverá ser realizado com o professor de programação.
 - Quando tiverem decidido quais são as funcionalidades a serem desenvolvidas vocês devem 
 fazer uma lista de tarefas para completar estas funcionalidades como fizeram na sprint 
 passada. Lembrem-se que as funcionalidades já devem possuir CSS aplicado, ou seja, não 
