@@ -8,10 +8,10 @@
 |:-------------------:|
 |<h3>**Sprint 2**</h3>| 
 |**(ALTERAÇÃO DE `DATAS` E `NÚMEROS` DE SPRINTS DO TRABALHO ORIGINAL)**|
-- Vocês devem realizar/revisar o planejamento da sprint 2 de desenvolvimento de acordo com as 
-instruções contidas neste documento.
-Selecione a partir do product backlog quais funcionalidades serão desenvolvidas nesta sprint. Leve as 
-seguintes considerações durante o planejamento:
+|Vocês devem **realizar/revisar o planejamento da sprint 2** de desenvolvimento de acordo com as 
+instruções contidas neste documento.|
+|Selecione a partir do product backlog quais funcionalidades serão desenvolvidas nesta sprint.| 
+|**Leve as seguintes considerações durante o planejamento:**|
 - Converse bastante com os integrantes do seu grupo para verificar quantas funcionalidades vocês 
 conseguem entregar. Procurem pensar em quais tarefas vão ter que realizar para fazer o 
 desenvolvimento das funcionalidades. Vá anotando estas tarefas pois elas farão parte do seu 
