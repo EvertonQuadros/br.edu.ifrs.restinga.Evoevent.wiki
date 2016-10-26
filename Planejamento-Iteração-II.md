@@ -22,17 +22,12 @@
 |Preencham a planilha de planejamento e **entreguem no `Moodle` até `04/11` (`22:00`)**. **Apenas uma planilha por grupo.**|
 |Terminado o planejamento é hora de começar a trabalhar no projeto fazendo as tarefas planejadas.|
 |**`Observação 2:`** **Este documento está alterando as datas planejadas na descrição do trabalho original.** 
-Na disciplina de APS foi realizada uma modificação e só teremos mais esta sprint (sprint 2) 
-totalizando 3 sprints no trabalho (sprint 0 – concepção, sprint 1 e sprint 2). A média final do 
-trabalho é a média das notas nas 3 sprints. Vejam com o professor de programação como fica na 
-disciplina de programação.
-ENTREGÁVEIS SPRINT - MODELAGEM 28/11
-- escrita dos casos de uso implementados nesta sprint.
-- atualização do diagrama de classes (modelo conceitual) com métodos, classes entidade, controle e 
-fronteira. Atualizar somente parte do diagrama, ou seja, não esqueça que a modelagem também é 
-incremental. Para esta sprint somente as classes que estão envolvidas nas funcionalidades 
-implementadas é que devem ser atualizadas.
-- diagramas de sequência para as funcionalidades implementadas nesta sprint
-- diagrama de componente;
-- diagrama de implantação
+|Na disciplina de **AnProj** **foi realizada uma modificação** e **só teremos mais esta Sprint (sprint 2) totalizando 3 sprints no trabalho (sprint 0 – concepção, sprint 1 e sprint 2). `A média final do trabalho é a média das notas nas 3 sprints`**. Vejam com o professor de programação como fica na disciplina de programação.|
+|**ENTREGÁVEIS SPRINT - `MODELAGEM 28/11`**|
+|**`escrita dos casos de uso implementados nesta sprint.`**|
+|**`atualização do diagrama de classes (modelo conceitual) com métodos, classes entidade, controle e fronteira. Atualizar somente parte do diagrama, ou seja, não esqueça que a modelagem também é incremental. Para esta sprint somente as classes que estão envolvidas nas funcionalidades implementadas é que devem ser atualizadas.`**|
+|**`diagramas de sequência para as funcionalidades implementadas nesta sprint`**|
+|**`diagrama de componente;`**|
+|**`diagrama de implantação;`**|
+
 ***
