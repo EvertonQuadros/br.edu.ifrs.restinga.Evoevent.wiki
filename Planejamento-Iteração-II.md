@@ -26,7 +26,7 @@
 |**ENTREGÁVEIS SPRINT - `MODELAGEM 28/11`**|
 |**`escrita dos casos de uso implementados nesta sprint.`**|
 |**`atualização do diagrama de classes (modelo conceitual) com métodos, classes entidade, controle e fronteira. Atualizar somente parte do diagrama, ou seja, não esqueça que a modelagem também é incremental. Para esta sprint somente as classes que estão envolvidas nas funcionalidades implementadas é que devem ser atualizadas.`**|
-|**`diagramas de sequência para as funcionalidades implementadas nesta sprint`**|
+|**`diagramas de sequência para as funcionalidades implementadas nesta sprint;`**|
 |**`diagrama de componente;`**|
 |**`diagrama de implantação;`**|
 
