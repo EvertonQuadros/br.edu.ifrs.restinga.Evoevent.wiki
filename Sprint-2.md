@@ -18,71 +18,80 @@
 |U06|Modelar diagrama de implantação|[**`Éverton`**](https://github.com/EvertonQuadros)|**24/09/2016**|P - Tarefa Padrão do Projeto na `Sprint`|
 
 ***
-**RF002: Cadastrar Usuário**
+**RF003:  Requisitar Promoção: Gerente de Eventos/Revisor de Trabalhos**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Modelar as classes do banco de dados|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
-|T02|Desenvolver primeiras classes de modelo e ligação do projeto com `Hibernate`|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
-|T03|Desenvolver `JSF` da tela inicial (home)|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
-|T04|Integrar template ao `JSF` da tela inicial|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
-|T05|Desenvolver formulário padrão com os dados para cadastro do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**09/10/2016**|
-|T06|Realizar validações nos campos do formulário em `JavaScript`|[**`Carlos Conceição`**](https://github.com/carlos79)|`PENDENTE`|
-|T07|Adicionar/implementar operação de cadastro de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**10/10/2016**|
-|T08|Integrar formulário ao banco de dados|[**`Éverton`**](https://github.com/EvertonQuadros)|**10/10/2016**|
-|T09|Realizar testes para validar a implementação da US|[**`Éverton`**](https://github.com/EvertonQuadros)|**12/10/2016**|
+|T01||[**`Éverton`**](https://github.com/EvertonQuadros)|**05/11/2016**|Adicionar consultas ao banco de dados, como por exemplo a consulta no método de controle que adicionar uma nova requisição a lista de requisições dos adminstradores, e a altera o tipo perfil para gerente de eventos.|
+|T02||[**`Éverton`**](https://github.com/EvertonQuadros)|**05/11/2016**|Verificar se o template pode ser reaproveitado ou se mudanças devem ser feitas.|
+|T03||[**`Éverton`**](https://github.com/EvertonQuadros)|**05/11/2016**|Aplicar o layout a um arquivo JSF de nome perfilOpcao.xhtml com o codigo necessário para exibir uma pequeno formulário onde o usuário preencherá uma requisição ao administrador, esta requisição pode ter os seguintes campos, Descrição (corpo) e enviar a data do pedido para o administrador. A requisição deve ser enviada para o perfil null (sistema).|
+|T04||[**`Éverton`**](https://github.com/EvertonQuadros)|**05/11/2016**|O acesso a página de requisição ou caixa de diálogo (dialog) deve ser feita através do perfil do usuário (visualizar perfil).|
+|T05||[**`Éverton`**](https://github.com/EvertonQuadros)|**06/11/2016**|Deve ser implementava a classe view para a nossa funcionalidade, caso a mesma seja incluída em um dialog, esta chamada deve estar presente na view, assim como os métodos necessário como por exemplo para o envio da requisição para o sistema.|
+|T06||[**`Éverton`**](https://github.com/EvertonQuadros)|**06/11/2016**|Adicionar os método necessários para a funcionalidade na classe de controle (se necessário), lembrando que estaremos utilizando uma view para integrar a tela com a classe de controle e algo pode ser implementado lá neste sentido.|
+|T07||[**`Éverton`**](https://github.com/EvertonQuadros)|**07/11/2016**|Melhorar a parte gráfica desta funcionalidade se possível, se optarmos por utilizar um Dialog o refino deve ser feito na página de visualização do perfil, para que o usuário possa navegar em seu perfil.|
+|T08||[**`Éverton`**](https://github.com/EvertonQuadros)|**07/11/2016**|O envio da requisição deve estar atrelado a validações como por exemplo se o campo descrição estiver vazio (ou conter apenas espaços em branco), se o usuário já não enviou uma requisição deste tipo, e se o mesmo já não teve sua requisição negada ou então se o mesmo já não possui as permisões. Ex. Um gerente de eventos não pode enviar outra requisição pedindo para ser gerente de eventos.|
+|T09||[**`Éverton`**](https://github.com/EvertonQuadros)|**08/11/2016**|Realizar os testes necessário, inclusive validando a parte de visualização da página em busca de erros, o teste se faz necessário em diferentes resoluções também e se possível nos computadores do laboratório onde faremos a demonstração aos professores.|
 
 ***
-**RF032: Notificar E-Mail**
+**RF004:  Agendar Eventos**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Implementar módulo de notificação por `E-Mail`|[**`Éverton`**](https://github.com/EvertonQuadros)|**12/10/2016**||
-|T02|realizar validações referentes ao envio de `E-Mail` (verificar validade dos dados)|[**`Éverton`**](https://github.com/EvertonQuadros)|**12/10/2016**||
-|T03|Realizar testes para validar a implementação da US|[**`Éverton`**](https://github.com/EvertonQuadros)|**14/10/2016**||
+|T01||[**`Éverton`**](https://github.com/EvertonQuadros)|**30/10/2016**|Modelar tabela no banco de dados que guarda as informações dos eventos, devemos nos basear no diagrama de classes conceitual e imaginar outros campos que sejam necessários manter para que os dados sejam coerentes.|
+|T02||[**`Éverton`**](https://github.com/EvertonQuadros)|**01/11/2016**|Verificar se o template padrão pode ser reaproveitado para essa funcionalidade ou devemos criar um template novo.|
+|T03||[**`Éverton`**](https://github.com/EvertonQuadros)|**01/11/2016**|Adicionar o template criado ou reaproveitado a uma nova pagina JSF (xhtml) da funcionalidade|
+|T04||[**`Éverton`**](https://github.com/EvertonQuadros)|**01/11/2016**|Integrar acesso a página para o gerente de eventos na própria home através da opção Eventos|
+|T05||[**`Éverton`**](https://github.com/EvertonQuadros)|**30/10/2016**|Criar a classe view que fará a comunicação da exibição da nossa página JSF com as classes de controle|
+|T06||[**`Éverton`**](https://github.com/EvertonQuadros)|**30/10/2016**|Criar e implementar o métodos/atributos da classe de controle e da Entidade que farão a comunicação com o banco de dados e com a tabela que criamos para eventos|
+|T07||[**`Éverton`**](https://github.com/EvertonQuadros)|**30/10/2016**|Implementar métodos específicos que sejam utilizados apenas pela JSF desta funcionalidade para as classes de controle ou view. Por se tratar de uma funcionalidade restrita (apenas gerente de eventos) devemos adicionar este método na classe de operação.|
+|T08||[**`Éverton`**](https://github.com/EvertonQuadros)|**02/11/2016**|Implementar a parte gráfica da nossa JSF, devemos utilizar os padrões já definidos na documentação do projeto, de cor, templates, nomes e etc..|
+|T09||[**`Éverton`**](https://github.com/EvertonQuadros)|**03/11/2016**|Realizar validações nos campos do formulário de agendamento de eventos, outras validações podem surgir a medida que novos campos forem pensados, estas validações já devem estar presentes na funcionalidade antes do testes finais.|
+|T10||[**`Éverton`**](https://github.com/EvertonQuadros)|**03/11/2016**|Após a validação estar funcional adicionar as validações em javascript para os campos do nosso formulário.|
+|T11||[**`Éverton`**](https://github.com/EvertonQuadros)|**04/11/2016**|Realizar testes finais exploratórios para testar a navegação e as validações da nossa funcionalidade, verificar se o banco está guardando as informações corretamente e se não há exceções no console de Netbeans/Glassfish.|
 
 ***
-**RF001: Efetuar Autenticação**
+**RF006:  Listar Eventos**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Desenvolver `JSF` da tela inicial (`Home`) do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**14/10/2016**||
-|T02|Implementar tela (caixa de diálogo) na `Home` para autenticar usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**14/10/2016**||
-|T03|Criar formulário de autenticação tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|**14/10/2016**||
-|T04|Criar `Template` padrão para a tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|**14/10/2016**||
-|T05|Aplicar `template` padrão a tela de autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|**14/10/2016**||
-|T06|Implementar validações na tela de autenticação em `JavaScript`|[**`Carlos Conceição`**](https://github.com/carlos79)|**23/10/2016**||
-|T07|Adicionar/implementar operação de busca de cadastro para realizar autenticação|[**`Éverton`**](https://github.com/EvertonQuadros)|**15/10/2016**||
-|T08|Tratar variáveis de sessão para guardar usuário autenticado no sistema|[**`Éverton`**](https://github.com/EvertonQuadros)|**15/10/2016**||
-|T09|Realizar testes para validar a implementação da `US`|[**`Éverton`**](https://github.com/EvertonQuadros)|**16/10/2016**||
-
-
-***
-**RF021: Visualizar Perfil**
-
-|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
-|:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Implementar `JSF` da tela de perfil do usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**19/10/2016**||
-|T02|Criar `Template` padrão para tela de perfis de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**19/10/2016**||
-|T03|Aplicar `Template` padrão a tela de perfil de usuário|[**`Éverton`**](https://github.com/EvertonQuadros)|**19/10/2016**||
-|T04|Adicionar/implementar operação de busca de cadastro por dados de sessão|[**`Éverton`**](https://github.com/EvertonQuadros)|**19/10/2016**||
-|T05|Preencher perfil do usuário com os dados da busca|[**`Éverton`**](https://github.com/EvertonQuadros)|**20/10/2016**||
-|T06|Realizar testes para validar a implementação da `US`|[**`Éverton`**](https://github.com/EvertonQuadros)|**20/10/2016**||
+|T01||[**`Carlos`**](https://github.com/Carlos79)||Adicionar consultas ao banco de dados, como por exemplo a consulta listagem dos eventos para determinados filtros, podemos buscar estes eventos por filtros pré-estabelecidos como por exemplo por dados preenchidos pelo usuário no cadastro como áreas de interesse.|
+|T02||[**`Carlos`**](https://github.com/Carlos79)||Podemos utilizar o template padrão para esta funcionalidade.|
+|T03||[**`Carlos`**](https://github.com/Carlos79)||Uma página separada pode ser interessante para adicionarmos buscas avançadas dos eventos.|
+|T04||[**`Carlos`**](https://github.com/Carlos79)||Deve ser possível acessar os eventos através da página principal como visitante, da home como usuário autenticado e também através do perfil do usuário, neste caso, terá acesso a uma listagem dos eventos em que está inscrito. Se houver uma página de busca avançada deve estar acessível apenas na home.|
+|T05||[**`Carlos`**](https://github.com/Carlos79)||Implementar a classe View para a nossa busca avançada.|
+|T06||[**`Carlos`**](https://github.com/Carlos79)||Os métodos caso hajam para filtros avançados devem ser adicionados neste momento e devem ficar nas classes de controle|
+|T07||[**`Carlos`**](https://github.com/Carlos79)||O front-end deve ser adicionado/implementado na página JSF. Deve estar fortemente baseado na prototipação realizado em nosso projeto.|
+|T08||[**`Carlos`**](https://github.com/Carlos79)||Validações devem ser realizadas nos campos em que forem preenchidos pelo usuário nas buscas avançadas, não podemos permitir por exemplo que o usuário insira caracteres inválidos que possam causar exceções ou resultados indesejados no banco de dados (injeção de sql?).|
+|T09||[**`Carlos`**](https://github.com/Carlos79)||Realizar os testes necessário, inclusive validando a parte de visualização da página em busca de erros, o teste se faz necessário em diferentes resoluções também e se possível nos computadores do laboratório onde faremos a demonstração aos professores.|
 
 
 ***
-**RF037: Adicionar Cadastro/Promoção**
+**RF007:  Detalhar Eventos**
 
 |ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
 |:-:|:-----|:----------:|:-------------:|:---------:|
-|T01|Implementar `JSF` da tela de opções avançadas|[**`Éverton`**](https://github.com/EvertonQuadros)|**16/10/2016**||
-|T02|Aplicar `Template` padrão da tela de opções avançadas|[**`Éverton`**](https://github.com/EvertonQuadros)|**16/10/2016**||
-|T03|Listar todos cadastros aguardando avaliação do administrador|[**`Éverton`**](https://github.com/EvertonQuadros)|**16/10/2016**||
-|T04|Adicionar/implementar operação de busca de cadastros aguardando avaliação|[**`Éverton`**](https://github.com/EvertonQuadros)|**16/10/2016**||
-|T05|Adicionar/implementar operação alteração de cadastro (aceito)|[**`Éverton`**](https://github.com/EvertonQuadros)|**16/10/2016**||
-|T06|Adicionar/implementar operação para remoção de cadastro (recusado)|[**`Éverton`**](https://github.com/EvertonQuadros)|**17/10/2016**||
-|T07|integrar notificação via `E-Mail` para endereço de e-mail do cadastro|[**`Éverton`**](https://github.com/EvertonQuadros)|**17/10/2016**||
-|T08|Realizar testes para validar a implementação da `US`|[**`Éverton`**](https://github.com/EvertonQuadros)|**18/10/2016**||
+|T01||[**`Carlos`**](https://github.com/Carlos79)||Adicionar consulta caso haja no banco de dados para trazer os dados do evento selecionado pelo usuário.|
+|T02||[**`Carlos`**](https://github.com/Carlos79)||Desenvolver um template ou reaproveitar um existente para mostrar a exibição detalhada de um evento selecionado, o modelo da template deve obedecer os padrões estabelecidos em nossa prototipação.|
+|T03||[**`Carlos`**](https://github.com/Carlos79)||Desenvolver um arquivos JSF (xhtml) da página para detalhamento do evento. Esta página pode conter fotos, que serão posteriormente adicionadas.|
+|T04||[**`Carlos`**](https://github.com/Carlos79)||O detalhamento de eventos deve estar presente em todas as páginas onde temos uma listagem de eventos, isso significa, que ondem tivermos listagem, teremos um botão que detalha um determinado evento escolhido pelo usuário.|
+|T05||[**`Carlos`**](https://github.com/Carlos79)||Criar e implementar uma classe view para adicionarmos e preenchermos a nossa página JSF de detalhamento de eventos.|
+|T06||[**`Carlos`**](https://github.com/Carlos79)||Criar métodos específicos caso existam para a nossa classe de controle, relativa ao detalhamento de eventos.|
+|T07||[**`Carlos`**](https://github.com/Carlos79)||Adicionar a parte gráfica, a página de detalhamento de eventos, este front-end deve obedecer ou estar fortemente baseado em nossa prototipação.|
+|T08||[**`Carlos`**](https://github.com/Carlos79)||Realizar os testes necessário, inclusive validando a parte de visualização da página em busca de erros, o teste se faz necessário em diferentes resoluções também e se possível nos computadores do laboratório onde faremos a demonstração aos professores.|
+
+***
+**RF011:  Submeter Inscrição**
+
+|ID|TAREFA|RESPONSÁVEIS|DATA DE ENTREGA|OBSERVAÇÕES|
+|:-:|:-----|:----------:|:-------------:|:---------:|
+|T01||[**`Éverton`**](https://github.com/EvertonQuadros)|**14/11/2016**|Adicionar comandos caso haja necessidade no banco de dados para trazer inserir registros de submissão de inscrição para um usuário.|
+|T02||[**`Éverton`**](https://github.com/EvertonQuadros)|**14/11/2016**|Adicionar uma caixa de diálogo que permita o usuário preencher alguns campos opcionais e enviar uma submissão de inscrição para o gerente de eventos (gera uma requisição) que vamos tratar nas próximas sprints.|
+|T03||[**`Éverton`**](https://github.com/EvertonQuadros)|**14/11/2016**|Integrar esta caixa de diálogo a JSF de detalhamente de eventos para que possamos exibir caso seja possível a opção de submissão de evento ao usuário.|
+|T04||[**`Éverton`**](https://github.com/EvertonQuadros)|**14/11/2016**|Reutilizar a própria view que utilizamos em detalhamente para realizar operações que possam ser necessárias para a funcionalidade de submissão de inscrição.|
+|T05||[**`Éverton`**](https://github.com/EvertonQuadros)|**16/11/2016**|Implementar métodos específicos que sejam utilizados apenas pela JSF desta funcionalidade para as classes de controle ou view.|
+|T06||[**`Éverton`**](https://github.com/EvertonQuadros)|**16/11/2016**|Adicionar a parte gráfica, a página de detalhamento de eventos, este front-end deve obedecer ou estar fortemente baseado em nossa prototipação.|
+|T07||[**`Éverton`**](https://github.com/EvertonQuadros)|**18/11/2016**|A exibição da opção de submissão deve estar condicionada a validações da mesma forma que o preenchimento do formulário. Por exemplo, não podemos exibir a opção de submissão de inscrição para um usuário que está inscrito no evento ou em um evento que não recebe mais inscrições.|
+|T08||[**`Éverton`**](https://github.com/EvertonQuadros)|**18/11/2016**|Realizar os testes necessário, inclusive validando a parte de visualização da página em busca de erros, o teste se faz necessário em diferentes resoluções também e se possível nos computadores do laboratório onde faremos a demonstração aos professores.|
 
 ***
 ***    
