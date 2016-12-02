@@ -23,7 +23,7 @@ O projeto abrange duas disciplinas do curso de análise e desenvolvimento de sis
 ***
 ### **Equipe de desenvolvimento:**
 #### [`Éverton Quadros do Couto`](https://github.com/EvertonQuadros)
-#### [`Carlos Conceição`](https://github.com/carlos79)
+ [`Carlos Conceição`](https://github.com/carlos79)
 ***
 [**`Wiki MarkDown Help`**](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
                        
